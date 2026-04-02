@@ -1,0 +1,599 @@
+[
+  {
+    "type": 1,
+    "description": "If f(x) = 3x + 0, what is f(1)?",
+    "answers": [
+      "5",
+      "3",
+      "13",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is (9 + 4)²?",
+    "answers": [
+      "177",
+      "165",
+      "178",
+      "169"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = -4, what is x² - 4x + 4?",
+    "answers": [
+      "36",
+      "45",
+      "51",
+      "27"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the least common multiple of 1 and 1?",
+    "answers": [
+      "11",
+      "7",
+      "1",
+      "13"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the greatest common divisor of 3 and 20?",
+    "answers": [
+      "12",
+      "1",
+      "11",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If f(x) = 1x + 10, what is f(5)?",
+    "answers": [
+      "19",
+      "1",
+      "11",
+      "15"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is (7 + 6)²?",
+    "answers": [
+      "183",
+      "182",
+      "169",
+      "181"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 10, what is x² - 4x + 4?",
+    "answers": [
+      "53",
+      "61",
+      "68",
+      "64"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the least common multiple of 2 and 5?",
+    "answers": [
+      "5",
+      "10",
+      "0",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the greatest common divisor of 2 and 20?",
+    "answers": [
+      "2",
+      "9",
+      "15",
+      "10"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If f(x) = 1x + 7, what is f(-5)?",
+    "answers": [
+      "9",
+      "12",
+      "2",
+      "13"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is (4 + 4)²?",
+    "answers": [
+      "54",
+      "80",
+      "64",
+      "48"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 10, what is x² - 4x + 4?",
+    "answers": [
+      "55",
+      "64",
+      "75",
+      "62"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the least common multiple of 8 and 9?",
+    "answers": [
+      "78",
+      "72",
+      "76",
+      "88"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the greatest common divisor of 11 and 4?",
+    "answers": [
+      "11",
+      "1",
+      "17",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If f(x) = 1x + -9, what is f(5)?",
+    "answers": [
+      "2",
+      "-4",
+      "7",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is (4 + 9)²?",
+    "answers": [
+      "174",
+      "169",
+      "159",
+      "158"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 5, what is x² - 4x + 4?",
+    "answers": [
+      "7",
+      "9",
+      "17",
+      "23"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the least common multiple of 6 and 9?",
+    "answers": [
+      "4",
+      "18",
+      "23",
+      "28"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the greatest common divisor of 5 and 14?",
+    "answers": [
+      "12",
+      "1",
+      "3",
+      "16"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If f(x) = 4x + -2, what is f(-5)?",
+    "answers": [
+      "-22"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is (3 + 6)²?",
+    "answers": [
+      "72",
+      "89",
+      "81",
+      "83"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 8, what is x² - 4x + 4?",
+    "answers": [
+      "23",
+      "36",
+      "27",
+      "44"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the least common multiple of 1 and 2?",
+    "answers": [
+      "14",
+      "2",
+      "0",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the greatest common divisor of 4 and 3?",
+    "answers": [
+      "16",
+      "8",
+      "13",
+      "1"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If f(x) = 3x + -1, what is f(5)?",
+    "answers": [
+      "1",
+      "11",
+      "8",
+      "14"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is (4 + 1)²?",
+    "answers": [
+      "21",
+      "12",
+      "32",
+      "25"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 3, what is x² - 4x + 4?",
+    "answers": [
+      "1",
+      "10",
+      "12",
+      "13"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the least common multiple of 10 and 7?",
+    "answers": [
+      "83",
+      "61",
+      "70",
+      "74"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the greatest common divisor of 20 and 9?",
+    "answers": [
+      "2",
+      "7",
+      "8",
+      "1"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If f(x) = 5x + -1, what is f(-2)?",
+    "answers": [
+      "-11",
+      "1",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is (2 + 4)²?",
+    "answers": [
+      "43",
+      "36",
+      "24",
+      "44"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = -9, what is x² - 4x + 4?",
+    "answers": [
+      "127",
+      "123",
+      "121",
+      "128"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the least common multiple of 2 and 8?",
+    "answers": [
+      "8",
+      "21",
+      "11",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the greatest common divisor of 19 and 12?",
+    "answers": [
+      "10",
+      "12",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If f(x) = 4x + 5, what is f(-2)?",
+    "answers": [
+      "-3",
+      "12",
+      "1",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is (6 + 1)²?",
+    "answers": [
+      "52",
+      "58",
+      "49",
+      "42"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -2, what is x² - 4x + 4?",
+    "answers": [
+      "7",
+      "29",
+      "16",
+      "31"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the least common multiple of 5 and 9?",
+    "answers": [
+      "60",
+      "45",
+      "41",
+      "40"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the greatest common divisor of 7 and 15?",
+    "answers": [
+      "11",
+      "14",
+      "1",
+      "13"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If f(x) = 5x + 7, what is f(1)?",
+    "answers": [
+      "0",
+      "12",
+      "10",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is (6 + 6)²?",
+    "answers": [
+      "137",
+      "151",
+      "156",
+      "144"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 1, what is x² - 4x + 4?",
+    "answers": [
+      "1",
+      "9",
+      "15",
+      "5"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the least common multiple of 3 and 6?",
+    "answers": [
+      "3",
+      "10",
+      "2",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the greatest common divisor of 5 and 20?",
+    "answers": [
+      "2",
+      "5",
+      "0",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If f(x) = 3x + 9, what is f(4)?",
+    "answers": [
+      "11",
+      "34",
+      "10",
+      "21"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is (4 + 1)²?",
+    "answers": [
+      "25",
+      "29",
+      "38",
+      "17"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 2, what is x² - 4x + 4?",
+    "answers": [
+      "7",
+      "0",
+      "2",
+      "13"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the least common multiple of 9 and 8?",
+    "answers": [
+      "72",
+      "79",
+      "81",
+      "66"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the greatest common divisor of 9 and 17?",
+    "answers": [
+      "2",
+      "7",
+      "1",
+      "11"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  }
+]

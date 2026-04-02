@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'corporate culture'?",
+    "answers": ["企业文化", "公司文化", "商业文化", "组织文化"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Gōngsī zhèngzài jìnxíng dà guīmó de jiégòu tiáozhěng' means 'The company is undergoing a large-scale restructuring'. The word for 'restructuring' is ____.",
+    "answers": ["结构调整", "人事变动", "业务重组", "战略调整"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'merger and acquisition' in Chinese?",
+    "answers": ["并购", "收购", "合并", "兼并"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'stakeholder' is ____.",
+    "answers": ["利益相关者", "股东", "投资者", "合作伙伴"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'shìchǎng dìngwèi' mean?",
+    "answers": ["市场定位", "市场营销", "市场调研", "市场分析"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè kuǎn chǎnpǐn zhǔyào zhēnduì niánqīng xiāofèi zhě' means 'This product mainly targets young consumers'. The word for 'targets' is ____.",
+    "answers": ["针对", "面向", "对准", "对于"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'intellectual property' in Chinese?",
+    "answers": ["知识产权", "智慧财产", "知识版权", "工业产权"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'patent' in Chinese is ____.",
+    "answers": ["专利", "版权", "商标", "注册"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'blockchain'?",
+    "answers": ["区块链", "比特币", "加密货币", "分布式账本"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Dà shùjù jìshù zhèngzài gǎibiàn gègè hángyè' means 'Big data technology is changing various industries'. The word for 'big data' is ____.",
+    "answers": ["大数据", "云计算", "物联网", "人工智能"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'virtual reality' in Chinese?",
+    "answers": ["虚拟现实", "增强现实", "混合现实", "扩展现实"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'automation' is ____.",
+    "answers": ["自动化", "机械化", "智能化", "电子化"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'kě zàishēng zīyuán' mean?",
+    "answers": ["可再生资源", "不可再生资源", "自然资源", "人力资源"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Quánqiú biànnuǎn dǎozhì jíduān tiānqì pínfán fāshēng' means 'Global warming leads to frequent extreme weather'. The word for 'global warming' is ____.",
+    "answers": ["全球变暖", "气候变化", "温室效应", "暖冬现象"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'carbon footprint' in Chinese?",
+    "answers": ["碳足迹", "碳排放", "碳减排", "碳中和"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'recycling' in Chinese is ____.",
+    "answers": ["回收利用", "循环利用", "废物利用", "再利用"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'biodiversity'?",
+    "answers": ["生物多样性", "物种多样性", "生态多样性", "基因多样性"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Shēngtài xìtǒng de pínghéng duì rénlèi shēngcún zhìguān zhòngyào' means 'The balance of the ecosystem is crucial to human survival'. The word for 'ecosystem' is ____.",
+    "answers": ["生态系统", "生态环境", "生态圈", "生物圈"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'greenhouse gas' in Chinese?",
+    "answers": ["温室气体", "有害气体", "工业废气", "汽车尾气"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'deforestation' is ____.",
+    "answers": ["森林砍伐", "森林破坏", "森林消失", "森林减少"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xīn lǐ xué' mean?",
+    "answers": ["心理学", "生理学", "社会学", "人类学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā cóng xiǎo jiù biǎoxiàn chū yìyú chángrén de yīnyuè tiānfù' means 'He showed extraordinary musical talent since childhood'. The word for 'talent' is ____.",
+    "answers": ["天赋", "才能", "才华", "天分"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'emotional intelligence' in Chinese?",
+    "answers": ["情商", "智商", "逆商", "财商"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'cognitive' in Chinese is ____.",
+    "answers": ["认知", "认识", "感知", "察觉"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'self-esteem'?",
+    "answers": ["自尊", "自信", "自卑", "自爱"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Yìyù zhèng shì yī zhǒng chángjiàn de xīnlǐ jíbìng' means 'Depression is a common mental illness'. The word for 'depression' is ____.",
+    "answers": ["抑郁症", "焦虑症", "恐惧症", "强迫症"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'post-traumatic stress disorder' in Chinese?",
+    "answers": ["创伤后应激障碍", "创伤后遗症", "心理创伤", "精神创伤"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'therapy' is ____.",
+    "answers": ["治疗", "理疗", "疗法", "诊疗"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'jīngjì wēijī' mean?",
+    "answers": ["经济危机", "金融危机", "债务危机", "货币危机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Shīyè lǜ shàngshēng dǎozhì shèhuì wěntí jiājù' means 'Rising unemployment rate leads to social problems worsening'. The word for 'unemployment rate' is ____.",
+    "answers": ["失业率", "就业率", "通胀率", "增长率"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'gross domestic product' in Chinese?",
+    "answers": ["国内生产总值", "国民生产总值", "人均收入", "经济总量"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'inflation' in Chinese is ____.",
+    "answers": ["通货膨胀", "通货紧缩", "物价上涨", "货币贬值"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'monetary policy'?",
+    "answers": ["货币政策", "财政政策", "经济政策", "金融政策"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Shuìshōu shì guójiā cáizhèng shōurù de zhǔyào láiyuán' means 'Tax is the main source of national fiscal revenue'. The word for 'tax' is ____.",
+    "answers": ["税收", "税务", "税款", "税金"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'interest rate' in Chinese?",
+    "answers": ["利率", "汇率", "税率", "费率"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'stock market' is ____.",
+    "answers": ["股票市场", "证券市场", "资本市场", "金融市场"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'fēngxiǎn tóuzī' mean?",
+    "answers": ["风险投资", "天使投资", "股权投资", "基金投资"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhōngděng jiàoyù de pǔjí tígāole guómín de wénhuà sùzhì' means 'The popularization of secondary education has improved the cultural quality of citizens'. The word for 'secondary education' is ____.",
+    "answers": ["中等教育", "高等教育", "初等教育", "职业教育"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'lifelong learning' in Chinese?",
+    "answers": ["终身学习", "继续教育", "成人教育", "在职培训"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'curriculum' in Chinese is ____.",
+    "answers": ["课程设置", "教学大纲", "课程安排", "教学计划"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'scholarship'?",
+    "answers": ["奖学金", "助学金", "贷学金", "补助金"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jiàoshī de zérèn bùjǐn shì chuánshòu zhīshi, gèng shì péiyǎng xuéshēng de pǐndé' means 'Teachers' responsibility is not only to impart knowledge, but also to cultivate students' moral character'. The word for 'impart' is ____.",
+    "answers": ["传授", "教授", "教导", "教育"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'critical thinking' in Chinese?",
+    "answers": ["批判性思维", "创造性思维", "逻辑思维", "逆向思维"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'urbanization' is ____.",
+    "answers": ["城市化", "城镇化", "都市化", "现代化"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'rénkǒu lǎolíng huà' mean?",
+    "answers": ["人口老龄化", "人口增长", "人口减少", "人口迁移"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Shèhuì bǎozhàng tǐxì bāokuò yīliáo, yǎnglǎo, shīyè děng fāngmiàn' means 'The social security system includes medical care, pension, unemployment, etc.'. The word for 'social security' is ____.",
+    "answers": ["社会保障", "社会保险", "社会福利", "社会救济"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'gender equality' in Chinese?",
+    "answers": ["性别平等", "男女平等", "性别歧视", "女性权利"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'multiculturalism' in Chinese is ____.",
+    "answers": ["多元文化主义", "文化多元性", "文化多样性", "跨文化主义"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'global governance'?",
+    "answers": ["全球治理", "国际治理", "世界治理", "地球治理"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Guójì màoyì zhōng de guānshuì zhàng'ài yǐngxiǎngle quánqiú jīngjì de fāzhǎn' means 'Tariff barriers in international trade affect the development of the global economy'. The word for 'tariff' is ____.",
+    "answers": ["关税", "税收", "贸易税", "进口税"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

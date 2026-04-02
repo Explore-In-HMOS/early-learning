@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'pulls objects toward Earth'?",
+    "answers": [
+      "Sound",
+      "Mass",
+      "Speed",
+      "Gravity"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'a push or a pull'?",
+    "answers": [
+      "Force",
+      "Friction",
+      "Speed",
+      "Energy"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'ability to do work'?",
+    "answers": [
+      "Force",
+      "Speed",
+      "Magnet",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'travels faster than sound'?",
+    "answers": [
+      "Force",
+      "Magnet",
+      "Temperature",
+      "Light"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'travels through vibrations'?",
+    "answers": [
+      "Sound",
+      "Friction",
+      "Mass",
+      "Temperature"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'attracts iron'?",
+    "answers": [
+      "Light",
+      "Magnet",
+      "Mass",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'resists motion'?",
+    "answers": [
+      "Magnet",
+      "Mass",
+      "Friction",
+      "Speed"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'distance divided by time'?",
+    "answers": [
+      "Force",
+      "Speed",
+      "Friction",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'amount of matter'?",
+    "answers": [
+      "Light",
+      "Force",
+      "Mass",
+      "Magnet"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'measure of hotness'?",
+    "answers": [
+      "Speed",
+      "Mass",
+      "Temperature",
+      "Force"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'pulls objects toward Earth'?",
+    "answers": [
+      "Sound",
+      "Friction",
+      "Gravity",
+      "Force"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'a push or a pull'?",
+    "answers": [
+      "Sound",
+      "Energy",
+      "Friction",
+      "Force"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'ability to do work'?",
+    "answers": [
+      "Gravity",
+      "Speed",
+      "Force",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'travels faster than sound'?",
+    "answers": [
+      "Sound",
+      "Energy",
+      "Speed",
+      "Light"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'travels through vibrations'?",
+    "answers": [
+      "Mass",
+      "Force",
+      "Speed",
+      "Sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'attracts iron'?",
+    "answers": [
+      "Energy",
+      "Magnet",
+      "Sound",
+      "Force"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'resists motion'?",
+    "answers": [
+      "Sound",
+      "Force",
+      "Magnet",
+      "Friction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'distance divided by time'?",
+    "answers": [
+      "Temperature",
+      "Speed",
+      "Energy",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'amount of matter'?",
+    "answers": [
+      "Temperature",
+      "Mass",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'measure of hotness'?",
+    "answers": [
+      "Gravity",
+      "Mass",
+      "Temperature",
+      "Sound"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'pulls objects toward Earth'?",
+    "answers": [
+      "Temperature",
+      "Gravity",
+      "Sound",
+      "Magnet"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'a push or a pull'?",
+    "answers": [
+      "Friction",
+      "Force",
+      "Magnet",
+      "Temperature"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'ability to do work'?",
+    "answers": [
+      "Mass",
+      "Magnet",
+      "Friction",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'travels faster than sound'?",
+    "answers": [
+      "Gravity",
+      "Light",
+      "Speed",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'travels through vibrations'?",
+    "answers": [
+      "Magnet",
+      "Speed",
+      "Sound",
+      "Energy"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'attracts iron'?",
+    "answers": [
+      "Magnet",
+      "Gravity",
+      "Light",
+      "Energy"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'resists motion'?",
+    "answers": [
+      "Energy",
+      "Mass",
+      "Sound",
+      "Friction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'distance divided by time'?",
+    "answers": [
+      "Sound",
+      "Magnet",
+      "Temperature",
+      "Speed"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'amount of matter'?",
+    "answers": [
+      "Energy",
+      "Force",
+      "Light",
+      "Mass"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'measure of hotness'?",
+    "answers": [
+      "Mass",
+      "Force",
+      "Friction",
+      "Temperature"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'pulls objects toward Earth'?",
+    "answers": [
+      "Gravity",
+      "Light",
+      "Temperature",
+      "Speed"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'a push or a pull'?",
+    "answers": [
+      "Mass",
+      "Temperature",
+      "Force",
+      "Friction"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'ability to do work'?",
+    "answers": [
+      "Temperature",
+      "Sound",
+      "Friction",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'travels faster than sound'?",
+    "answers": [
+      "Temperature",
+      "Friction",
+      "Light",
+      "Magnet"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'travels through vibrations'?",
+    "answers": [
+      "Friction",
+      "Magnet",
+      "Temperature",
+      "Sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'attracts iron'?",
+    "answers": [
+      "Magnet",
+      "Sound",
+      "Energy",
+      "Temperature"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'resists motion'?",
+    "answers": [
+      "Energy",
+      "Friction",
+      "Mass",
+      "Temperature"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'distance divided by time'?",
+    "answers": [
+      "Magnet",
+      "Energy",
+      "Speed",
+      "Friction"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'amount of matter'?",
+    "answers": [
+      "Mass",
+      "Magnet",
+      "Temperature",
+      "Gravity"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'measure of hotness'?",
+    "answers": [
+      "Temperature",
+      "Energy",
+      "Friction",
+      "Mass"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'pulls objects toward Earth'?",
+    "answers": [
+      "Temperature",
+      "Energy",
+      "Force",
+      "Gravity"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'a push or a pull'?",
+    "answers": [
+      "Mass",
+      "Light",
+      "Speed",
+      "Force"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'ability to do work'?",
+    "answers": [
+      "Friction",
+      "Magnet",
+      "Light",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'travels faster than sound'?",
+    "answers": [
+      "Light",
+      "Gravity",
+      "Magnet",
+      "Sound"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'travels through vibrations'?",
+    "answers": [
+      "Temperature",
+      "Magnet",
+      "Gravity",
+      "Sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'attracts iron'?",
+    "answers": [
+      "Magnet",
+      "Friction",
+      "Gravity",
+      "Sound"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'resists motion'?",
+    "answers": [
+      "Force",
+      "Temperature",
+      "Sound",
+      "Friction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'distance divided by time'?",
+    "answers": [
+      "Speed",
+      "Mass",
+      "Temperature",
+      "Magnet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which science term matches this definition: 'amount of matter'?",
+    "answers": [
+      "Light",
+      "Force",
+      "Friction",
+      "Mass"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which science term matches this definition: 'measure of hotness'?",
+    "answers": [
+      "Temperature",
+      "Friction",
+      "Light",
+      "Speed"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

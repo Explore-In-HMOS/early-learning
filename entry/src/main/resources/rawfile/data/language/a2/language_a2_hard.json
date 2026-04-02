@@ -1,0 +1,359 @@
+[
+  {
+    "type": 2,
+    "description": "How do you say 'I have never been to Beijing' in Chinese?",
+    "answers": ["我从没去过北京", "我去过北京", "我没去北京", "我不去北京"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Rúguǒ míngtiān xià yǔ, wǒ jiù bù qù' means 'If it rains tomorrow, I won't go'. The word for 'if' is ____.",
+    "answers": ["如果", "假如", "要是", "倘若"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'environment'?",
+    "answers": ["环境", "周围", "条件", "情况"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'although' in Chinese is ____.",
+    "answers": ["虽然", "但是", "即使", "尽管"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'The more I study Chinese, the more interesting it becomes' in Chinese?",
+    "answers": ["我越学中文越有意思", "我学中文很有意思", "中文越来越有意思", "我学习中文很有趣"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā bùjǐn huì shuō Yīngyǔ, érqiě huì shuō Fǎyǔ' means 'He not only speaks English, but also speaks French'. The word for 'not only' is ____.",
+    "answers": ["不仅", "不但", "不只", "不光"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yǐhòu' mean when used as 'after' in a sentence?",
+    "answers": ["以后 (after)", "以前 (before)", "现在 (now)", "后来 (later)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'traffic' is ____.",
+    "answers": ["交通", "运输", "通行", "来往"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am used to getting up early' in Chinese?",
+    "answers": ["我习惯早起", "我喜欢早起", "我要早起", "我会早起"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā bǎ shū fàng zài zhuōzi shàng' means 'He put the book on the table'. This sentence uses the 把 structure. The word for 'put' is ____.",
+    "answers": ["放", "摆", "置", "搁"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to translate'?",
+    "answers": ["翻译", "解释", "转换", "变化"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'culture' in Chinese is ____.",
+    "answers": ["文化", "文明", "文学", "艺术"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I wish I could go to China' in Chinese?",
+    "answers": ["我希望我能去中国", "我要去中国", "我想去中国", "我去中国"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Suízhe jīngjì de fāzhǎn' means 'With the development of economy'. The word for 'development' is ____.",
+    "answers": ["发展", "发达", "进展", "成长"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'technology'?",
+    "answers": ["技术", "科技", "科学", "工艺"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'relationship' is ____.",
+    "answers": ["关系", "联系", "关联", "来往"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'No matter how busy he is, he always exercises' in Chinese?",
+    "answers": ["不管多忙，他都锻炼", "他很忙，他锻炼", "如果忙，他锻炼", "虽然忙，他锻炼"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè běn shū bǐ wǒ xiǎngxiàng de nán' means 'This book is harder than I imagined'. The word for 'imagine' is ____.",
+    "answers": ["想象", "想", "思考", "以为"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'mǎmǎhǔhǔ' mean?",
+    "answers": ["马马虎虎 (so-so)", "认认真真 (serious)", "高高兴兴 (happy)", "匆匆忙忙 (hurried)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'discount' in Chinese is ____.",
+    "answers": ["打折", "优惠", "减价", "便宜"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am not used to the food here' in Chinese?",
+    "answers": ["我不习惯这里的食物", "我不喜欢这里的食物", "我吃不惯这里的食物", "我不吃这里的食物"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā yí kàn dào wǒ jiù xiào le' means 'As soon as he saw me, he smiled'. The structure for 'as soon as' is ____.",
+    "answers": ["一...就...", "刚...就...", "才...就...", "立刻...就..."],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'opportunity'?",
+    "answers": ["机会", "时机", "机遇", "良机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to continue' in Chinese is ____.",
+    "answers": ["继续", "持续", "连续", "接着"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have been studying Chinese for three years' in Chinese?",
+    "answers": ["我学中文三年了", "我学三年中文", "我学了三年中文", "我学习中文三年"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā bùdàn cōngmíng, érqiě yònggōng' means 'He is not only smart, but also hardworking'. The word for 'hardworking' is ____.",
+    "answers": ["用功", "努力", "勤奋", "刻苦"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'fānyì' mean?",
+    "answers": ["翻译 (translate)", "解释 (explain)", "说话 (speak)", "交流 (communicate)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'international' is ____.",
+    "answers": ["国际", "世界", "全球", "国外"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'He speaks Chinese as fluently as a native speaker' in Chinese?",
+    "answers": ["他中文说得像中国人一样流利", "他说中文很流利", "他中文很好", "他是中国人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒmen yīnggāi hùxiāng bāngzhù' means 'We should help each other'. The word for 'each other' is ____.",
+    "answers": ["互相", "相互", "彼此", "双方"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'success'?",
+    "answers": ["成功", "胜利", "成就", "成果"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to improve' in Chinese is ____.",
+    "answers": ["提高", "进步", "改善", "改进"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'No matter what you say, I won't believe it' in Chinese?",
+    "answers": ["不管你说什么，我都不信", "你说什么，我信", "如果你说，我信", "虽然你说，我信"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè zhǒng xiànxiàng hěn pǔbiàn' means 'This phenomenon is very common'. The word for 'phenomenon' is ____.",
+    "answers": ["现象", "现像", "情况", "状态"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bìyè' mean?",
+    "answers": ["毕业 (graduate)", "考试 (exam)", "学习 (study)", "上学 (attend school)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'career' is ____.",
+    "answers": ["事业", "职业", "工作", "专业"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am looking forward to meeting you' in Chinese?",
+    "answers": ["我期待见到你", "我想见到你", "我要见到你", "我喜欢见到你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā gěi wǒ liú xià le shēn kè de yìn xiàng' means 'He left a deep impression on me'. The word for 'impression' is ____.",
+    "answers": ["印象", "影响", "记忆", "回忆"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'schedule'?",
+    "answers": ["日程", "时间表", "计划", "安排"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to book' (reserve) in Chinese is ____.",
+    "answers": ["预订", "预定", "预约", "预购"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'It doesn't matter whether he comes or not' in Chinese?",
+    "answers": ["他来不来没关系", "他来不来都可以", "他必须来", "他不应该来"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de jiànyì hěn yǒu jiàzhí' means 'His suggestion is very valuable'. The word for 'suggestion' is ____.",
+    "answers": ["建议", "意见", "提议", "看法"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'gǎnjué' mean?",
+    "answers": ["感觉 (feeling)", "感情 (emotion)", "感动 (touched)", "感受 (experience)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'advantage' is ____.",
+    "answers": ["优点", "优势", "长处", "好处"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'On the contrary, I think he is right' in Chinese?",
+    "answers": ["相反，我认为他是对的", "但是，我认为他是对的", "所以，我认为他是对的", "因为，我认为他是对的"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè jiàn shì qíng bìxū mǎshàng chǔlǐ' means 'This matter must be dealt with immediately'. The word for 'deal with' is ____.",
+    "answers": ["处理", "办理", "解决", "处分"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'atmosphere'?",
+    "answers": ["气氛", "氛围", "空气", "环境"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to adapt' in Chinese is ____.",
+    "answers": ["适应", "适合", "应", "合"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I don't care about money' in Chinese?",
+    "answers": ["我不在乎钱", "我不要钱", "我喜欢钱", "我需要钱"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā yòng yōumò de fāngshì huídá' means 'He answered in a humorous way'. The word for 'humorous' is ____.",
+    "answers": ["幽默", "滑稽", "有趣", "好笑"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'jīnglǐ' mean?",
+    "answers": ["经理 (manager)", "经历 (experience)", "经过 (pass by)", "经常 (often)"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

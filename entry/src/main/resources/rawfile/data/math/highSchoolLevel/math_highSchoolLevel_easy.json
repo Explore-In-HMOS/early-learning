@@ -1,0 +1,596 @@
+[
+  {
+    "type": 1,
+    "description": "If x = -4, what is 1x + 8?",
+    "answers": [
+      "5",
+      "8",
+      "7",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 4 × 7?",
+    "answers": [
+      "29",
+      "28",
+      "27",
+      "24"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the area of a triangle with base 10 and height 13?",
+    "answers": [
+      "65",
+      "67",
+      "68",
+      "61"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 13²?",
+    "answers": [
+      "168",
+      "169",
+      "171",
+      "166"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "For x = 13, what is 2x + 3?",
+    "answers": [
+      "26",
+      "29",
+      "27",
+      "31"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -7, what is 1x + 0?",
+    "answers": [
+      "-7"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 3 × 9?",
+    "answers": [
+      "29",
+      "27",
+      "24",
+      "25"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the area of a triangle with base 10 and height 19?",
+    "answers": [
+      "97",
+      "93",
+      "91",
+      "95"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 16²?",
+    "answers": [
+      "255",
+      "259",
+      "258",
+      "256"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "For x = 12, what is 2x + 3?",
+    "answers": [
+      "27",
+      "24",
+      "28",
+      "26"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 3, what is 1x + 6?",
+    "answers": [
+      "7",
+      "9",
+      "11",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 9 × 7?",
+    "answers": [
+      "60",
+      "66",
+      "63",
+      "65"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the area of a triangle with base 13 and height 6?",
+    "answers": [
+      "39",
+      "43",
+      "41",
+      "37"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 7²?",
+    "answers": [
+      "51",
+      "49",
+      "53",
+      "50"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "For x = 1, what is 2x + 3?",
+    "answers": [
+      "3",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 1, what is 5x + -7?",
+    "answers": [
+      "-2",
+      "2",
+      "0",
+      "1"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 1 × 10?",
+    "answers": [
+      "13",
+      "10",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the area of a triangle with base 6 and height 14?",
+    "answers": [
+      "42",
+      "38",
+      "46",
+      "44"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 4²?",
+    "answers": [
+      "20",
+      "14",
+      "18",
+      "16"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "For x = 7, what is 2x + 3?",
+    "answers": [
+      "17",
+      "19",
+      "15",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 10, what is 1x + 4?",
+    "answers": [
+      "13",
+      "14",
+      "12",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 8 × 11?",
+    "answers": [
+      "84",
+      "91",
+      "88",
+      "89"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the area of a triangle with base 10 and height 9?",
+    "answers": [
+      "43",
+      "42",
+      "47",
+      "45"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 1²?",
+    "answers": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "For x = 13, what is 2x + 3?",
+    "answers": [
+      "25",
+      "29",
+      "26",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 10, what is 1x + 8?",
+    "answers": [
+      "19",
+      "15",
+      "20",
+      "18"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 9 × 7?",
+    "answers": [
+      "63",
+      "66",
+      "61",
+      "65"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the area of a triangle with base 11 and height 17?",
+    "answers": [
+      "97",
+      "94",
+      "96",
+      "95"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 18²?",
+    "answers": [
+      "324",
+      "320",
+      "326",
+      "321"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "For x = 9, what is 2x + 3?",
+    "answers": [
+      "21",
+      "24",
+      "18",
+      "25"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 6, what is 5x + 3?",
+    "answers": [
+      "33",
+      "35",
+      "30",
+      "36"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 9 × 5?",
+    "answers": [
+      "45",
+      "42",
+      "43",
+      "48"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the area of a triangle with base 7 and height 14?",
+    "answers": [
+      "49",
+      "47",
+      "51",
+      "45"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 3²?",
+    "answers": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "For x = 14, what is 2x + 3?",
+    "answers": [
+      "32",
+      "33",
+      "31",
+      "28"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -8, what is 2x + 9?",
+    "answers": [
+      "-7"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 12 × 11?",
+    "answers": [
+      "132",
+      "134",
+      "133",
+      "130"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the area of a triangle with base 19 and height 3?",
+    "answers": [
+      "26",
+      "29",
+      "28",
+      "25"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 9²?",
+    "answers": [
+      "82",
+      "77",
+      "81",
+      "83"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "For x = 9, what is 2x + 3?",
+    "answers": [
+      "24",
+      "21",
+      "18",
+      "25"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 9, what is 4x + 2?",
+    "answers": [
+      "37",
+      "35",
+      "38",
+      "40"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 10 × 8?",
+    "answers": [
+      "84",
+      "82",
+      "80",
+      "79"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the area of a triangle with base 10 and height 7?",
+    "answers": [
+      "35",
+      "32",
+      "31",
+      "36"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 11²?",
+    "answers": [
+      "121",
+      "124",
+      "123",
+      "118"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "For x = 2, what is 2x + 3?",
+    "answers": [
+      "6",
+      "10",
+      "4",
+      "7"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 7, what is 4x + 5?",
+    "answers": [
+      "36",
+      "33",
+      "31",
+      "34"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 11 × 1?",
+    "answers": [
+      "13",
+      "11",
+      "7",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the area of a triangle with base 18 and height 14?",
+    "answers": [
+      "124",
+      "126",
+      "128",
+      "127"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 10²?",
+    "answers": [
+      "97",
+      "103",
+      "98",
+      "100"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "For x = 1, what is 2x + 3?",
+    "answers": [
+      "5",
+      "7",
+      "2",
+      "9"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

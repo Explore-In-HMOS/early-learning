@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your pencil breaks during class.",
+    "answers": [
+      "Find a trusted adult.",
+      "Ask for a sharpener.",
+      "Tell the teacher honestly.",
+      "Take turns."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You spill water on the floor.",
+    "answers": [
+      "Water it.",
+      "Wipe it up safely.",
+      "Take turns.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? You cannot find your bag.",
+    "answers": [
+      "Check the last place you used it.",
+      "Tie it or ask for help.",
+      "Try turning it.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? A toy car will not move.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Tie it or ask for help.",
+      "Try turning it.",
+      "Take turns."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Two friends want the same book.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tie it or ask for help.",
+      "Take turns.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You forgot your homework.",
+    "answers": [
+      "Tell the teacher honestly.",
+      "Ask for a sharpener.",
+      "Water it.",
+      "Wipe it up safely."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? The puzzle piece does not fit.",
+    "answers": [
+      "Water it.",
+      "Wipe it up safely.",
+      "Check the wheels or batteries.",
+      "Try turning it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You are lost in a store.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tell the teacher honestly.",
+      "Take turns.",
+      "Check the last place you used it."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your shoe lace is open.",
+    "answers": [
+      "Try turning it.",
+      "Tie it or ask for help.",
+      "Take turns.",
+      "Wipe it up safely."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? The plant looks dry.",
+    "answers": [
+      "Wipe it up safely.",
+      "Water it.",
+      "Check the wheels or batteries.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your pencil breaks during class.",
+    "answers": [
+      "Tie it or ask for help.",
+      "Ask for a sharpener.",
+      "Tell the teacher honestly.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You spill water on the floor.",
+    "answers": [
+      "Wipe it up safely.",
+      "Water it.",
+      "Ask for a sharpener.",
+      "Try turning it."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? You cannot find your bag.",
+    "answers": [
+      "Find a trusted adult.",
+      "Take turns.",
+      "Check the last place you used it.",
+      "Wipe it up safely."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? A toy car will not move.",
+    "answers": [
+      "Wipe it up safely.",
+      "Water it.",
+      "Check the wheels or batteries.",
+      "Check the last place you used it."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Two friends want the same book.",
+    "answers": [
+      "Wipe it up safely.",
+      "Take turns.",
+      "Tie it or ask for help.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You forgot your homework.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tell the teacher honestly.",
+      "Ask for a sharpener.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? The puzzle piece does not fit.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Tie it or ask for help.",
+      "Take turns.",
+      "Try turning it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You are lost in a store.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Ask for a sharpener.",
+      "Tie it or ask for help.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your shoe lace is open.",
+    "answers": [
+      "Ask for a sharpener.",
+      "Tie it or ask for help.",
+      "Find a trusted adult.",
+      "Water it."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? The plant looks dry.",
+    "answers": [
+      "Water it.",
+      "Ask for a sharpener.",
+      "Check the last place you used it.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your pencil breaks during class.",
+    "answers": [
+      "Take turns.",
+      "Water it.",
+      "Wipe it up safely.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You spill water on the floor.",
+    "answers": [
+      "Wipe it up safely.",
+      "Tell the teacher honestly.",
+      "Check the wheels or batteries.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? You cannot find your bag.",
+    "answers": [
+      "Water it.",
+      "Wipe it up safely.",
+      "Check the last place you used it.",
+      "Try turning it."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? A toy car will not move.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Check the last place you used it.",
+      "Take turns.",
+      "Wipe it up safely."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Two friends want the same book.",
+    "answers": [
+      "Check the last place you used it.",
+      "Find a trusted adult.",
+      "Take turns.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You forgot your homework.",
+    "answers": [
+      "Tell the teacher honestly.",
+      "Ask for a sharpener.",
+      "Check the wheels or batteries.",
+      "Check the last place you used it."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? The puzzle piece does not fit.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Try turning it.",
+      "Ask for a sharpener.",
+      "Wipe it up safely."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You are lost in a store.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Water it.",
+      "Take turns.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your shoe lace is open.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tie it or ask for help.",
+      "Take turns.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? The plant looks dry.",
+    "answers": [
+      "Try turning it.",
+      "Check the wheels or batteries.",
+      "Water it.",
+      "Tell the teacher honestly."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your pencil breaks during class.",
+    "answers": [
+      "Water it.",
+      "Take turns.",
+      "Ask for a sharpener.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You spill water on the floor.",
+    "answers": [
+      "Tell the teacher honestly.",
+      "Check the wheels or batteries.",
+      "Wipe it up safely.",
+      "Take turns."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? You cannot find your bag.",
+    "answers": [
+      "Ask for a sharpener.",
+      "Try turning it.",
+      "Take turns.",
+      "Check the last place you used it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? A toy car will not move.",
+    "answers": [
+      "Try turning it.",
+      "Check the wheels or batteries.",
+      "Tell the teacher honestly.",
+      "Tie it or ask for help."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Two friends want the same book.",
+    "answers": [
+      "Check the last place you used it.",
+      "Tell the teacher honestly.",
+      "Take turns.",
+      "Water it."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You forgot your homework.",
+    "answers": [
+      "Take turns.",
+      "Check the wheels or batteries.",
+      "Tell the teacher honestly.",
+      "Try turning it."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? The puzzle piece does not fit.",
+    "answers": [
+      "Wipe it up safely.",
+      "Ask for a sharpener.",
+      "Tell the teacher honestly.",
+      "Try turning it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You are lost in a store.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tell the teacher honestly.",
+      "Wipe it up safely.",
+      "Take turns."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your shoe lace is open.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Tie it or ask for help.",
+      "Wipe it up safely.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? The plant looks dry.",
+    "answers": [
+      "Tell the teacher honestly.",
+      "Take turns.",
+      "Try turning it.",
+      "Water it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your pencil breaks during class.",
+    "answers": [
+      "Ask for a sharpener.",
+      "Try turning it.",
+      "Tell the teacher honestly.",
+      "Find a trusted adult."
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You spill water on the floor.",
+    "answers": [
+      "Tie it or ask for help.",
+      "Wipe it up safely.",
+      "Ask for a sharpener.",
+      "Tell the teacher honestly."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? You cannot find your bag.",
+    "answers": [
+      "Try turning it.",
+      "Check the last place you used it.",
+      "Tie it or ask for help.",
+      "Water it."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? A toy car will not move.",
+    "answers": [
+      "Check the last place you used it.",
+      "Water it.",
+      "Check the wheels or batteries.",
+      "Try turning it."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Two friends want the same book.",
+    "answers": [
+      "Tell the teacher honestly.",
+      "Find a trusted adult.",
+      "Take turns.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You forgot your homework.",
+    "answers": [
+      "Find a trusted adult.",
+      "Water it.",
+      "Tell the teacher honestly.",
+      "Ask for a sharpener."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? The puzzle piece does not fit.",
+    "answers": [
+      "Take turns.",
+      "Wipe it up safely.",
+      "Check the last place you used it.",
+      "Try turning it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? You are lost in a store.",
+    "answers": [
+      "Try turning it.",
+      "Find a trusted adult.",
+      "Water it.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best thing to do? Your shoe lace is open.",
+    "answers": [
+      "Find a trusted adult.",
+      "Tell the teacher honestly.",
+      "Tie it or ask for help.",
+      "Check the wheels or batteries."
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best thing to do? The plant looks dry.",
+    "answers": [
+      "Check the wheels or batteries.",
+      "Find a trusted adult.",
+      "Try turning it.",
+      "Water it."
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  }
+]

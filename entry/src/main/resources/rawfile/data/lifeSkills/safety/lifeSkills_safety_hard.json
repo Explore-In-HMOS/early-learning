@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for car?",
+    "answers": [
+      "Life jacket",
+      "Crosswalk",
+      "Seat belt",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for bike?",
+    "answers": [
+      "Life jacket",
+      "Sunscreen",
+      "Helmet",
+      "First aid kit"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for road?",
+    "answers": [
+      "Smoke alarm",
+      "Sunscreen",
+      "Crosswalk",
+      "Life jacket"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for boat?",
+    "answers": [
+      "Sunscreen",
+      "Seat belt",
+      "Emergency number",
+      "Life jacket"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for fire?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Crosswalk",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for sun?",
+    "answers": [
+      "Emergency number",
+      "Life jacket",
+      "Sunscreen",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for injury?",
+    "answers": [
+      "Emergency number",
+      "Fire extinguisher",
+      "First aid kit",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for home?",
+    "answers": [
+      "Smoke alarm",
+      "First aid kit",
+      "Sunscreen",
+      "Life jacket"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for street?",
+    "answers": [
+      "Crosswalk",
+      "Smoke alarm",
+      "Traffic light",
+      "Emergency number"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for help?",
+    "answers": [
+      "Life jacket",
+      "Emergency number",
+      "Traffic light",
+      "Helmet"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for car?",
+    "answers": [
+      "Helmet",
+      "Traffic light",
+      "Life jacket",
+      "Seat belt"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for bike?",
+    "answers": [
+      "Seat belt",
+      "Traffic light",
+      "Fire extinguisher",
+      "Helmet"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for road?",
+    "answers": [
+      "Sunscreen",
+      "Crosswalk",
+      "Emergency number",
+      "First aid kit"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for boat?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Fire extinguisher",
+      "Life jacket"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for fire?",
+    "answers": [
+      "Helmet",
+      "Fire extinguisher",
+      "Traffic light",
+      "Crosswalk"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for sun?",
+    "answers": [
+      "Smoke alarm",
+      "Sunscreen",
+      "Crosswalk",
+      "Life jacket"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for injury?",
+    "answers": [
+      "Life jacket",
+      "Fire extinguisher",
+      "First aid kit",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for home?",
+    "answers": [
+      "Smoke alarm",
+      "Seat belt",
+      "Traffic light",
+      "First aid kit"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for street?",
+    "answers": [
+      "Traffic light",
+      "Smoke alarm",
+      "Fire extinguisher",
+      "Crosswalk"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for help?",
+    "answers": [
+      "Sunscreen",
+      "Crosswalk",
+      "Emergency number",
+      "Life jacket"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for car?",
+    "answers": [
+      "Traffic light",
+      "Life jacket",
+      "Seat belt",
+      "First aid kit"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for bike?",
+    "answers": [
+      "Crosswalk",
+      "Emergency number",
+      "Helmet",
+      "Traffic light"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for road?",
+    "answers": [
+      "Sunscreen",
+      "Crosswalk",
+      "Life jacket",
+      "Helmet"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for boat?",
+    "answers": [
+      "Emergency number",
+      "Life jacket",
+      "Crosswalk",
+      "Sunscreen"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for fire?",
+    "answers": [
+      "Life jacket",
+      "Seat belt",
+      "Helmet",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for sun?",
+    "answers": [
+      "Life jacket",
+      "Sunscreen",
+      "Smoke alarm",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for injury?",
+    "answers": [
+      "First aid kit",
+      "Fire extinguisher",
+      "Emergency number",
+      "Sunscreen"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for home?",
+    "answers": [
+      "Smoke alarm",
+      "Sunscreen",
+      "Emergency number",
+      "Seat belt"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for street?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Traffic light",
+      "Sunscreen"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for help?",
+    "answers": [
+      "Emergency number",
+      "Fire extinguisher",
+      "Helmet",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for car?",
+    "answers": [
+      "Crosswalk",
+      "Seat belt",
+      "Emergency number",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for bike?",
+    "answers": [
+      "First aid kit",
+      "Traffic light",
+      "Fire extinguisher",
+      "Helmet"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for road?",
+    "answers": [
+      "Crosswalk",
+      "Smoke alarm",
+      "Helmet",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for boat?",
+    "answers": [
+      "Smoke alarm",
+      "Seat belt",
+      "Emergency number",
+      "Life jacket"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for fire?",
+    "answers": [
+      "Fire extinguisher",
+      "Seat belt",
+      "Life jacket",
+      "Traffic light"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for sun?",
+    "answers": [
+      "Life jacket",
+      "First aid kit",
+      "Sunscreen",
+      "Seat belt"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for injury?",
+    "answers": [
+      "Smoke alarm",
+      "Traffic light",
+      "First aid kit",
+      "Helmet"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for home?",
+    "answers": [
+      "Life jacket",
+      "Fire extinguisher",
+      "Sunscreen",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for street?",
+    "answers": [
+      "Life jacket",
+      "Traffic light",
+      "First aid kit",
+      "Seat belt"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for help?",
+    "answers": [
+      "Crosswalk",
+      "Seat belt",
+      "Emergency number",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for car?",
+    "answers": [
+      "Smoke alarm",
+      "Emergency number",
+      "First aid kit",
+      "Seat belt"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for bike?",
+    "answers": [
+      "Seat belt",
+      "Helmet",
+      "First aid kit",
+      "Life jacket"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for road?",
+    "answers": [
+      "Sunscreen",
+      "Crosswalk",
+      "Life jacket",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for boat?",
+    "answers": [
+      "Seat belt",
+      "Fire extinguisher",
+      "Life jacket",
+      "Sunscreen"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for fire?",
+    "answers": [
+      "Emergency number",
+      "First aid kit",
+      "Fire extinguisher",
+      "Sunscreen"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for sun?",
+    "answers": [
+      "Fire extinguisher",
+      "Sunscreen",
+      "Helmet",
+      "Life jacket"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for injury?",
+    "answers": [
+      "Life jacket",
+      "First aid kit",
+      "Fire extinguisher",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for home?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Seat belt",
+      "Emergency number"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which choice is the safest one for street?",
+    "answers": [
+      "Traffic light",
+      "Life jacket",
+      "Seat belt",
+      "Helmet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which choice is the safest one for help?",
+    "answers": [
+      "First aid kit",
+      "Crosswalk",
+      "Emergency number",
+      "Sunscreen"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  }
+]

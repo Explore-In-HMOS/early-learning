@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Happy'?",
+    "answers": [
+      "smile",
+      "yawn",
+      "jump",
+      "breathe"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Sad'?",
+    "answers": [
+      "stand tall",
+      "jump",
+      "cry",
+      "smile"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Angry'?",
+    "answers": [
+      "shake",
+      "frown",
+      "yawn",
+      "stand tall"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Scared'?",
+    "answers": [
+      "shake",
+      "hide",
+      "breathe",
+      "frown"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Excited'?",
+    "answers": [
+      "wide eyes",
+      "hide",
+      "cry",
+      "jump"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Calm'?",
+    "answers": [
+      "breathe",
+      "jump",
+      "hide",
+      "frown"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Surprised'?",
+    "answers": [
+      "wide eyes",
+      "frown",
+      "shake",
+      "stand tall"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Tired'?",
+    "answers": [
+      "wide eyes",
+      "yawn",
+      "jump",
+      "breathe"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Proud'?",
+    "answers": [
+      "shake",
+      "stand tall",
+      "frown",
+      "jump"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Nervous'?",
+    "answers": [
+      "breathe",
+      "frown",
+      "smile",
+      "shake"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Happy'?",
+    "answers": [
+      "frown",
+      "smile",
+      "shake",
+      "stand tall"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Sad'?",
+    "answers": [
+      "cry",
+      "smile",
+      "breathe",
+      "yawn"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Angry'?",
+    "answers": [
+      "yawn",
+      "frown",
+      "jump",
+      "cry"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Scared'?",
+    "answers": [
+      "yawn",
+      "jump",
+      "stand tall",
+      "hide"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Excited'?",
+    "answers": [
+      "stand tall",
+      "wide eyes",
+      "jump",
+      "hide"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Calm'?",
+    "answers": [
+      "hide",
+      "jump",
+      "breathe",
+      "shake"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Surprised'?",
+    "answers": [
+      "wide eyes",
+      "stand tall",
+      "yawn",
+      "shake"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Tired'?",
+    "answers": [
+      "breathe",
+      "jump",
+      "wide eyes",
+      "yawn"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Proud'?",
+    "answers": [
+      "wide eyes",
+      "hide",
+      "stand tall",
+      "frown"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Nervous'?",
+    "answers": [
+      "shake",
+      "breathe",
+      "stand tall",
+      "smile"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Happy'?",
+    "answers": [
+      "smile",
+      "wide eyes",
+      "frown",
+      "cry"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Sad'?",
+    "answers": [
+      "jump",
+      "breathe",
+      "shake",
+      "cry"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Angry'?",
+    "answers": [
+      "cry",
+      "frown",
+      "hide",
+      "stand tall"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Scared'?",
+    "answers": [
+      "smile",
+      "frown",
+      "breathe",
+      "hide"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Excited'?",
+    "answers": [
+      "wide eyes",
+      "stand tall",
+      "yawn",
+      "jump"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Calm'?",
+    "answers": [
+      "breathe",
+      "cry",
+      "smile",
+      "wide eyes"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Surprised'?",
+    "answers": [
+      "hide",
+      "frown",
+      "shake",
+      "wide eyes"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Tired'?",
+    "answers": [
+      "hide",
+      "yawn",
+      "smile",
+      "wide eyes"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Proud'?",
+    "answers": [
+      "wide eyes",
+      "stand tall",
+      "frown",
+      "yawn"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Nervous'?",
+    "answers": [
+      "yawn",
+      "stand tall",
+      "shake",
+      "smile"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Happy'?",
+    "answers": [
+      "shake",
+      "hide",
+      "cry",
+      "smile"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Sad'?",
+    "answers": [
+      "frown",
+      "cry",
+      "shake",
+      "wide eyes"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Angry'?",
+    "answers": [
+      "jump",
+      "frown",
+      "yawn",
+      "wide eyes"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Scared'?",
+    "answers": [
+      "hide",
+      "stand tall",
+      "breathe",
+      "smile"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Excited'?",
+    "answers": [
+      "jump",
+      "shake",
+      "stand tall",
+      "wide eyes"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Calm'?",
+    "answers": [
+      "wide eyes",
+      "breathe",
+      "stand tall",
+      "yawn"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Surprised'?",
+    "answers": [
+      "wide eyes",
+      "breathe",
+      "yawn",
+      "cry"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Tired'?",
+    "answers": [
+      "stand tall",
+      "jump",
+      "frown",
+      "yawn"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Proud'?",
+    "answers": [
+      "stand tall",
+      "jump",
+      "yawn",
+      "cry"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Nervous'?",
+    "answers": [
+      "jump",
+      "shake",
+      "cry",
+      "frown"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Happy'?",
+    "answers": [
+      "jump",
+      "hide",
+      "smile",
+      "breathe"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Sad'?",
+    "answers": [
+      "hide",
+      "cry",
+      "wide eyes",
+      "jump"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Angry'?",
+    "answers": [
+      "smile",
+      "hide",
+      "breathe",
+      "frown"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Scared'?",
+    "answers": [
+      "hide",
+      "wide eyes",
+      "breathe",
+      "stand tall"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Excited'?",
+    "answers": [
+      "stand tall",
+      "wide eyes",
+      "shake",
+      "jump"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Calm'?",
+    "answers": [
+      "breathe",
+      "jump",
+      "wide eyes",
+      "hide"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Surprised'?",
+    "answers": [
+      "breathe",
+      "frown",
+      "stand tall",
+      "wide eyes"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Tired'?",
+    "answers": [
+      "jump",
+      "hide",
+      "yawn",
+      "frown"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which face clue best matches the emotion 'Proud'?",
+    "answers": [
+      "yawn",
+      "stand tall",
+      "breathe",
+      "cry"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which face clue best matches the emotion 'Nervous'?",
+    "answers": [
+      "smile",
+      "shake",
+      "cry",
+      "breathe"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  }
+]

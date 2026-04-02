@@ -1,0 +1,352 @@
+[
+  {
+    "type": 1,
+    "description": "Complete the sentence: 'Nǐ jiào shénme míngzi?' means 'What is your name?'. The word for 'what' is ____.",
+    "answers": ["什么", "怎么", "为什么", "多么"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to eat'?",
+    "answers": ["吃", "喝", "睡", "做"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'today' is ____.",
+    "answers": ["今天", "明天", "昨天", "后天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I want to drink water' in Chinese?",
+    "answers": ["我要喝水", "我想吃饭", "我去学校", "我看书"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '10' in Chinese is ____.",
+    "answers": ["十", "百", "千", "万"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'teacher'?",
+    "answers": ["老师", "学生", "校长", "同学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'duì bu qǐ' means 'sorry'. The character for 'right/correct' is ____.",
+    "answers": ["对", "不", "起", "歉"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'friend'?",
+    "answers": ["朋友", "家人", "同事", "邻居"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'book' is ____.",
+    "answers": ["书", "本", "册", "卷"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am a student' in Chinese?",
+    "answers": ["我是学生", "我是老师", "我是医生", "我是工人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'tomorrow' in Chinese is ____.",
+    "answers": ["明天", "昨天", "今天", "后天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'to go'?",
+    "answers": ["去", "来", "回", "进"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'school' is ____.",
+    "answers": ["学校", "学院", "大学", "中学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to see' or 'to watch'?",
+    "answers": ["看", "见", "视", "观"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'bù kèqi' means 'you're welcome'. The character for 'not' is ____.",
+    "answers": ["不", "客", "气", "谢"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have a book' in Chinese?",
+    "answers": ["我有一本书", "我看一本书", "我要一本书", "我是书"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '100' in Chinese is ____.",
+    "answers": ["百", "千", "万", "亿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'father'?",
+    "answers": ["父亲", "爸爸", "爹", "父"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to speak' or 'to say' is ____.",
+    "answers": ["说", "讲", "话", "语"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to like'?",
+    "answers": ["喜欢", "爱", "好", "乐"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'qǐng wèn' means 'excuse me, may I ask...'. The character for 'please' is ____.",
+    "answers": ["请", "问", "谢", "对"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'How much is it?' in Chinese?",
+    "answers": ["多少钱", "几岁", "多久", "多大"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'time' is ____.",
+    "answers": ["时间", "时候", "时刻", "时期"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'to buy'?",
+    "answers": ["买", "卖", "购", "付"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '20' in Chinese is ____.",
+    "answers": ["二十", "十二", "两十", "廿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to come'?",
+    "answers": ["来", "去", "到", "回"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'morning' is ____.",
+    "answers": ["早上", "上午", "早晨", "早"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am Chinese' in Chinese?",
+    "answers": ["我是中国人", "我是中国", "我是华人", "我是中文"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'xià wǔ' means 'afternoon'. The character for 'afternoon' is ____.",
+    "answers": ["下午", "早上", "晚上", "中午"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'tea'?",
+    "answers": ["茶", "水", "果汁", "咖啡"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to be able to' is ____.",
+    "answers": ["会", "能", "可", "可以"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to know'?",
+    "answers": ["知道", "认识", "了解", "懂"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '30' in Chinese is ____.",
+    "answers": ["三十", "十三", "卅", "三十"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I love you' in Chinese?",
+    "answers": ["我爱你", "我喜欢你", "我想你", "我恨你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'home' is ____.",
+    "answers": ["家", "房", "屋", "庭"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'to sleep'?",
+    "answers": ["睡觉", "睡", "眠", "困"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'shàng xué' means 'to go to school'. The character for 'school' is ____.",
+    "answers": ["学", "校", "上", "去"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to work'?",
+    "answers": ["工作", "上班", "劳动", "做事"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'year' is ____.",
+    "answers": ["年", "岁", "载", "春"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am 20 years old' in Chinese?",
+    "answers": ["我二十岁", "我二十", "我今年二十", "我有二十岁"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '11' in Chinese is ____.",
+    "answers": ["十一", "一十一", "十和一", "十一"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'to listen'?",
+    "answers": ["听", "闻", "听见", "听到"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'evening' is ____.",
+    "answers": ["晚上", "夜晚", "晚", "夜"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to want'?",
+    "answers": ["要", "想", "需要", "愿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'méi guān xì' means 'it doesn't matter'. The character for 'not have' is ____.",
+    "answers": ["没", "关", "系", "有"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I don't understand' in Chinese?",
+    "answers": ["我不懂", "我不知道", "我不明白", "我不会"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to write' is ____.",
+    "answers": ["写", "书", "作", "著"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'to read'?",
+    "answers": ["读", "看", "阅", "念"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '1000' in Chinese is ____.",
+    "answers": ["千", "万", "百万", "千万"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to be happy'?",
+    "answers": ["高兴", "快乐", "愉快", "开心"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

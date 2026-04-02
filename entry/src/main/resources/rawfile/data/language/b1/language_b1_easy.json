@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "How do you say 'I am planning to travel to China next year' in Chinese?",
+    "answers": ["我计划明年去中国旅行", "我明年去中国", "我想去中国", "我喜欢去中国"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Nǐ zuìjìn zěnmeyàng?' means 'How have you been recently?' The word for 'recently' is ____.",
+    "answers": ["最近", "近来", "近日", "近期"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'interview'?",
+    "answers": ["面试", "见面", "会谈", "会议"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'experience' (noun) in Chinese is ____.",
+    "answers": ["经验", "经历", "体验", "阅历"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have a cold' in Chinese?",
+    "answers": ["我感冒了", "我发烧了", "我咳嗽了", "我头疼"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ xiǎng shēnqǐng zhè fèn gōngzuò' means 'I want to apply for this job'. The word for 'apply' is ____.",
+    "answers": ["申请", "请求", "要求", "求职"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xìngqù' mean?",
+    "answers": ["兴趣 (interest)", "爱好 (hobby)", "喜欢 (like)", "乐趣 (fun)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'downtown' or 'city center' is ____.",
+    "answers": ["市中心", "城市中心", "商业区", "繁华区"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am very satisfied with this hotel' in Chinese?",
+    "answers": ["我对这家酒店很满意", "我喜欢这家酒店", "这家酒店很好", "这家酒店不错"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de jiànkāng zhuàngkuàng hěn hǎo' means 'His health condition is very good'. The word for 'health' is ____.",
+    "answers": ["健康", "身体", "体质", "康健"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'luggage'?",
+    "answers": ["行李", "箱子", "包裹", "背包"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'culture shock' in Chinese is ____.",
+    "answers": ["文化冲击", "文化震荡", "文化差异", "文化冲突"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I need to make an appointment' in Chinese?",
+    "answers": ["我需要预约", "我要预约", "我想预约", "我预约"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè jiā gōngsī tígōng hěn hǎo de fúlì' means 'This company provides very good benefits'. The word for 'benefits' is ____.",
+    "answers": ["福利", "待遇", "薪水", "奖金"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yuángōng' mean?",
+    "answers": ["员工 (employee)", "工人 (worker)", "职员 (staff)", "同事 (colleague)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'environment' is ____.",
+    "answers": ["环境", "周围", "条件", "情况"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am looking forward to the summer vacation' in Chinese?",
+    "answers": ["我期待暑假", "我喜欢暑假", "我要暑假", "我希望暑假"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā gěi wǒ liú xià le shēn kè de yìn xiàng' means 'He left a deep impression on me'. The word for 'deep' is ____.",
+    "answers": ["深刻", "深厚", "深远", "深度"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'tradition'?",
+    "answers": ["传统", "习俗", "风俗", "习惯"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'value' (noun) in Chinese is ____.",
+    "answers": ["价值", "价格", "意义", "重要"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I prefer tea to coffee' in Chinese?",
+    "answers": ["比起咖啡我更喜欢茶", "我喜欢茶", "我喜欢咖啡", "茶比咖啡好"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài zhè fāngmiàn hěn yǒu jīngyàn' means 'He has a lot of experience in this area'. The word for 'area/aspect' is ____.",
+    "answers": ["方面", "方向", "领域", "范围"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'fāzhǎn' mean?",
+    "answers": ["发展 (development)", "发现 (discovery)", "发生 (happen)", "发明 (invention)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'relationship' is ____.",
+    "answers": ["关系", "联系", "关联", "来往"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I agree with your opinion' in Chinese?",
+    "answers": ["我同意你的意见", "我不同意", "你的意见很好", "我喜欢你的意见"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhège wèntí hěn fùzá' means 'This problem is very complicated'. The word for 'complicated' is ____.",
+    "answers": ["复杂", "简单", "麻烦", "困难"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'solution'?",
+    "answers": ["解决方案", "办法", "方法", "解答"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to communicate' in Chinese is ____.",
+    "answers": ["交流", "沟通", "通话", "联系"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am not used to the weather here' in Chinese?",
+    "answers": ["我不习惯这里的天气", "我不喜欢这里的天气", "这里的天气不好", "这里的天气很冷"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā shuōhuà de fāngshì hěn tèbié' means 'His way of speaking is very special'. The word for 'way/manner' is ____.",
+    "answers": ["方式", "方法", "办法", "风格"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yǔyán' mean?",
+    "answers": ["语言 (language)", "言语 (speech)", "语文 (Chinese)", "外语 (foreign language)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'purpose' is ____.",
+    "answers": ["目的", "目标", "意义", "意图"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have a part-time job' in Chinese?",
+    "answers": ["我有一份兼职工作", "我有一个工作", "我全职工作", "我找工作"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā měi tiān wǎnshàng fùxí gōngkè' means 'He reviews his lessons every evening'. The word for 'review' is ____.",
+    "answers": ["复习", "学习", "预习", "练习"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'dormitory'?",
+    "answers": ["宿舍", "公寓", "房间", "寝室"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to be late' in Chinese is ____.",
+    "answers": ["迟到", "晚到", "来晚", "误点"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am very nervous before the exam' in Chinese?",
+    "answers": ["考试前我很紧张", "我考试很紧张", "考试我紧张", "我很紧张考试"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de chéngjī hěn yōuxiù' means 'His grades are excellent'. The word for 'excellent' is ____.",
+    "answers": ["优秀", "优良", "良好", "优异"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'jiǎng' mean as a verb?",
+    "answers": ["讲 (to speak)", "说 (to say)", "谈 (to talk)", "话 (word)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'topic' is ____.",
+    "answers": ["话题", "主题", "题目", "议题"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'Let's keep in touch' in Chinese?",
+    "answers": ["我们保持联系", "我们联系", "我们见面", "我们聊天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ duì zhè jiàn shì méi xìngqù' means 'I am not interested in this matter'. The word for 'interest' is ____.",
+    "answers": ["兴趣", "趣味", "意思", "乐趣"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'neighbor'?",
+    "answers": ["邻居", "隔壁", "邻里", "邻人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to invite' in Chinese is ____.",
+    "answers": ["邀请", "约请", "请客", "聘"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am very happy to meet you' in Chinese?",
+    "answers": ["我很高兴认识你", "我喜欢你", "我认识你", "我快乐"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de biǎoqíng hěn yánsù' means 'His expression is very serious'. The word for 'serious' (expression) is ____.",
+    "answers": ["严肃", "严重", "认真", "正经"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bǎochí' mean?",
+    "answers": ["保持 (to maintain)", "保存 (to preserve)", "保护 (to protect)", "保留 (to retain)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'confidence' is ____.",
+    "answers": ["信心", "自信", "信念", "信用"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am considering studying abroad' in Chinese?",
+    "answers": ["我在考虑出国留学", "我想出国留学", "我要出国留学", "我出国留学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de jiànyì hěn yǒu jiàzhí' means 'His suggestion is very valuable'. The word for 'valuable' is ____.",
+    "answers": ["有价值", "重要", "值钱", "有意义"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

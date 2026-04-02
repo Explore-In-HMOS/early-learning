@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An apple falls from a tree.'?",
+    "answers": [
+      "Light",
+      "Speed",
+      "Gravity",
+      "Mass"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A child pushes a box.'?",
+    "answers": [
+      "Sound",
+      "Gravity",
+      "Force",
+      "Magnet"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A battery powers a toy.'?",
+    "answers": [
+      "Magnet",
+      "Energy",
+      "Mass",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'You see a rainbow after rain.'?",
+    "answers": [
+      "Light",
+      "Energy",
+      "Friction",
+      "Mass"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'You hear a bell ring.'?",
+    "answers": [
+      "Sound",
+      "Mass",
+      "Friction",
+      "Magnet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A fridge magnet sticks to the door.'?",
+    "answers": [
+      "Magnet",
+      "Gravity",
+      "Force",
+      "Mass"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A bike slows down when brakes are used.'?",
+    "answers": [
+      "Force",
+      "Friction",
+      "Temperature",
+      "Light"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A car travels 100 km in 2 hours.'?",
+    "answers": [
+      "Sound",
+      "Speed",
+      "Light",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A rock has more matter than a leaf.'?",
+    "answers": [
+      "Sound",
+      "Temperature",
+      "Mass",
+      "Gravity"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A thermometer shows how hot soup is.'?",
+    "answers": [
+      "Friction",
+      "Temperature",
+      "Mass",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An apple falls from a tree.'?",
+    "answers": [
+      "Magnet",
+      "Light",
+      "Speed",
+      "Gravity"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A child pushes a box.'?",
+    "answers": [
+      "Gravity",
+      "Energy",
+      "Mass",
+      "Force"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A battery powers a toy.'?",
+    "answers": [
+      "Light",
+      "Energy",
+      "Temperature",
+      "Speed"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'You see a rainbow after rain.'?",
+    "answers": [
+      "Friction",
+      "Speed",
+      "Light",
+      "Magnet"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'You hear a bell ring.'?",
+    "answers": [
+      "Energy",
+      "Temperature",
+      "Force",
+      "Sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A fridge magnet sticks to the door.'?",
+    "answers": [
+      "Temperature",
+      "Sound",
+      "Magnet",
+      "Force"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A bike slows down when brakes are used.'?",
+    "answers": [
+      "Friction",
+      "Light",
+      "Mass",
+      "Magnet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A car travels 100 km in 2 hours.'?",
+    "answers": [
+      "Force",
+      "Speed",
+      "Light",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A rock has more matter than a leaf.'?",
+    "answers": [
+      "Speed",
+      "Temperature",
+      "Light",
+      "Mass"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A thermometer shows how hot soup is.'?",
+    "answers": [
+      "Temperature",
+      "Speed",
+      "Light",
+      "Friction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An apple falls from a tree.'?",
+    "answers": [
+      "Energy",
+      "Gravity",
+      "Friction",
+      "Speed"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A child pushes a box.'?",
+    "answers": [
+      "Light",
+      "Friction",
+      "Force",
+      "Speed"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A battery powers a toy.'?",
+    "answers": [
+      "Force",
+      "Energy",
+      "Magnet",
+      "Friction"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'You see a rainbow after rain.'?",
+    "answers": [
+      "Energy",
+      "Speed",
+      "Light",
+      "Force"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'You hear a bell ring.'?",
+    "answers": [
+      "Speed",
+      "Force",
+      "Temperature",
+      "Sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A fridge magnet sticks to the door.'?",
+    "answers": [
+      "Magnet",
+      "Mass",
+      "Force",
+      "Sound"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A bike slows down when brakes are used.'?",
+    "answers": [
+      "Force",
+      "Speed",
+      "Temperature",
+      "Friction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A car travels 100 km in 2 hours.'?",
+    "answers": [
+      "Light",
+      "Speed",
+      "Energy",
+      "Mass"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A rock has more matter than a leaf.'?",
+    "answers": [
+      "Temperature",
+      "Force",
+      "Sound",
+      "Mass"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A thermometer shows how hot soup is.'?",
+    "answers": [
+      "Friction",
+      "Force",
+      "Light",
+      "Temperature"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An apple falls from a tree.'?",
+    "answers": [
+      "Gravity",
+      "Mass",
+      "Energy",
+      "Friction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A child pushes a box.'?",
+    "answers": [
+      "Friction",
+      "Force",
+      "Sound",
+      "Temperature"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A battery powers a toy.'?",
+    "answers": [
+      "Speed",
+      "Magnet",
+      "Gravity",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'You see a rainbow after rain.'?",
+    "answers": [
+      "Light",
+      "Mass",
+      "Friction",
+      "Gravity"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'You hear a bell ring.'?",
+    "answers": [
+      "Sound",
+      "Temperature",
+      "Friction",
+      "Magnet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A fridge magnet sticks to the door.'?",
+    "answers": [
+      "Magnet",
+      "Force",
+      "Mass",
+      "Gravity"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A bike slows down when brakes are used.'?",
+    "answers": [
+      "Speed",
+      "Force",
+      "Friction",
+      "Light"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A car travels 100 km in 2 hours.'?",
+    "answers": [
+      "Speed",
+      "Mass",
+      "Friction",
+      "Light"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A rock has more matter than a leaf.'?",
+    "answers": [
+      "Light",
+      "Mass",
+      "Temperature",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A thermometer shows how hot soup is.'?",
+    "answers": [
+      "Speed",
+      "Temperature",
+      "Gravity",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An apple falls from a tree.'?",
+    "answers": [
+      "Speed",
+      "Mass",
+      "Gravity",
+      "Temperature"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A child pushes a box.'?",
+    "answers": [
+      "Force",
+      "Mass",
+      "Magnet",
+      "Friction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A battery powers a toy.'?",
+    "answers": [
+      "Light",
+      "Magnet",
+      "Speed",
+      "Energy"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'You see a rainbow after rain.'?",
+    "answers": [
+      "Light",
+      "Energy",
+      "Sound",
+      "Magnet"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'You hear a bell ring.'?",
+    "answers": [
+      "Temperature",
+      "Sound",
+      "Light",
+      "Energy"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A fridge magnet sticks to the door.'?",
+    "answers": [
+      "Magnet",
+      "Temperature",
+      "Mass",
+      "Force"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A bike slows down when brakes are used.'?",
+    "answers": [
+      "Mass",
+      "Sound",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A car travels 100 km in 2 hours.'?",
+    "answers": [
+      "Temperature",
+      "Energy",
+      "Mass",
+      "Speed"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A rock has more matter than a leaf.'?",
+    "answers": [
+      "Mass",
+      "Gravity",
+      "Energy",
+      "Sound"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A thermometer shows how hot soup is.'?",
+    "answers": [
+      "Speed",
+      "Gravity",
+      "Mass",
+      "Temperature"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  }
+]

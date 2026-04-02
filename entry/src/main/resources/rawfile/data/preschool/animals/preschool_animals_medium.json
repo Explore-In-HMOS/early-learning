@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which group does a Cat belong to?",
+    "answers": [
+      "Bird",
+      "Amphibian",
+      "Mammal",
+      "Aquatic"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Dog belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Bird",
+      "Aquatic"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cow belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Lion belong to?",
+    "answers": [
+      "Aquatic",
+      "Bird",
+      "Mammal",
+      "Amphibian"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Elephant belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Duck belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Frog belong to?",
+    "answers": [
+      "Amphibian",
+      "Aquatic",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Fish belong to?",
+    "answers": [
+      "Aquatic",
+      "Amphibian",
+      "Mammal",
+      "Bird"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Horse belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Sheep belong to?",
+    "answers": [
+      "Bird",
+      "Mammal",
+      "Amphibian",
+      "Aquatic"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Chicken belong to?",
+    "answers": [
+      "Aquatic",
+      "Amphibian",
+      "Mammal",
+      "Bird"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Monkey belong to?",
+    "answers": [
+      "Bird",
+      "Mammal",
+      "Amphibian",
+      "Aquatic"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cat belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Dog belong to?",
+    "answers": [
+      "Mammal",
+      "Bird",
+      "Aquatic",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cow belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Bird",
+      "Aquatic"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Lion belong to?",
+    "answers": [
+      "Mammal",
+      "Amphibian",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Elephant belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Duck belong to?",
+    "answers": [
+      "Bird",
+      "Aquatic",
+      "Mammal",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Frog belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Fish belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Horse belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Sheep belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Chicken belong to?",
+    "answers": [
+      "Bird",
+      "Aquatic",
+      "Mammal",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Monkey belong to?",
+    "answers": [
+      "Aquatic",
+      "Amphibian",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cat belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Dog belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cow belong to?",
+    "answers": [
+      "Mammal",
+      "Amphibian",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Lion belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Elephant belong to?",
+    "answers": [
+      "Bird",
+      "Aquatic",
+      "Mammal",
+      "Amphibian"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Duck belong to?",
+    "answers": [
+      "Aquatic",
+      "Amphibian",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Frog belong to?",
+    "answers": [
+      "Amphibian",
+      "Aquatic",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Fish belong to?",
+    "answers": [
+      "Mammal",
+      "Amphibian",
+      "Bird",
+      "Aquatic"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Horse belong to?",
+    "answers": [
+      "Mammal",
+      "Amphibian",
+      "Bird",
+      "Aquatic"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Sheep belong to?",
+    "answers": [
+      "Mammal",
+      "Bird",
+      "Aquatic",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Chicken belong to?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Monkey belong to?",
+    "answers": [
+      "Bird",
+      "Amphibian",
+      "Mammal",
+      "Aquatic"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cat belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Dog belong to?",
+    "answers": [
+      "Bird",
+      "Amphibian",
+      "Aquatic",
+      "Mammal"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cow belong to?",
+    "answers": [
+      "Mammal",
+      "Amphibian",
+      "Aquatic",
+      "Bird"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Lion belong to?",
+    "answers": [
+      "Bird",
+      "Aquatic",
+      "Mammal",
+      "Amphibian"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Elephant belong to?",
+    "answers": [
+      "Amphibian",
+      "Aquatic",
+      "Mammal",
+      "Bird"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Duck belong to?",
+    "answers": [
+      "Bird",
+      "Mammal",
+      "Amphibian",
+      "Aquatic"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Frog belong to?",
+    "answers": [
+      "Bird",
+      "Amphibian",
+      "Mammal",
+      "Aquatic"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Fish belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Horse belong to?",
+    "answers": [
+      "Mammal",
+      "Bird",
+      "Amphibian",
+      "Aquatic"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Sheep belong to?",
+    "answers": [
+      "Amphibian",
+      "Aquatic",
+      "Mammal",
+      "Bird"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Chicken belong to?",
+    "answers": [
+      "Mammal",
+      "Aquatic",
+      "Bird",
+      "Amphibian"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Monkey belong to?",
+    "answers": [
+      "Amphibian",
+      "Aquatic",
+      "Bird",
+      "Mammal"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which group does a Cat belong to?",
+    "answers": [
+      "Aquatic",
+      "Mammal",
+      "Amphibian",
+      "Bird"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which group does a Dog belong to?",
+    "answers": [
+      "Mammal",
+      "Bird",
+      "Aquatic",
+      "Amphibian"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

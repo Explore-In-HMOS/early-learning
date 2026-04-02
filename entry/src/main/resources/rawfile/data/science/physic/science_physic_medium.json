@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gravity'?",
+    "answers": [
+      "measure of hotness",
+      "pulls objects toward Earth",
+      "amount of matter",
+      "ability to do work"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Force'?",
+    "answers": [
+      "a push or a pull",
+      "travels faster than sound",
+      "travels through vibrations",
+      "measure of hotness"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Energy'?",
+    "answers": [
+      "distance divided by time",
+      "pulls objects toward Earth",
+      "ability to do work",
+      "a push or a pull"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Light'?",
+    "answers": [
+      "resists motion",
+      "ability to do work",
+      "travels faster than sound",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Sound'?",
+    "answers": [
+      "pulls objects toward Earth",
+      "travels through vibrations",
+      "ability to do work",
+      "distance divided by time"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Magnet'?",
+    "answers": [
+      "travels faster than sound",
+      "attracts iron",
+      "distance divided by time",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Friction'?",
+    "answers": [
+      "measure of hotness",
+      "resists motion",
+      "amount of matter",
+      "a push or a pull"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Speed'?",
+    "answers": [
+      "distance divided by time",
+      "ability to do work",
+      "resists motion",
+      "amount of matter"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Mass'?",
+    "answers": [
+      "ability to do work",
+      "amount of matter",
+      "distance divided by time",
+      "a push or a pull"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Temperature'?",
+    "answers": [
+      "distance divided by time",
+      "measure of hotness",
+      "a push or a pull",
+      "resists motion"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gravity'?",
+    "answers": [
+      "pulls objects toward Earth",
+      "amount of matter",
+      "measure of hotness",
+      "distance divided by time"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Force'?",
+    "answers": [
+      "ability to do work",
+      "a push or a pull",
+      "measure of hotness",
+      "resists motion"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Energy'?",
+    "answers": [
+      "measure of hotness",
+      "resists motion",
+      "ability to do work",
+      "distance divided by time"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Light'?",
+    "answers": [
+      "travels faster than sound",
+      "distance divided by time",
+      "resists motion",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Sound'?",
+    "answers": [
+      "ability to do work",
+      "a push or a pull",
+      "travels through vibrations",
+      "measure of hotness"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Magnet'?",
+    "answers": [
+      "a push or a pull",
+      "attracts iron",
+      "amount of matter",
+      "resists motion"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Friction'?",
+    "answers": [
+      "attracts iron",
+      "amount of matter",
+      "a push or a pull",
+      "resists motion"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Speed'?",
+    "answers": [
+      "travels faster than sound",
+      "attracts iron",
+      "distance divided by time",
+      "amount of matter"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Mass'?",
+    "answers": [
+      "ability to do work",
+      "amount of matter",
+      "travels through vibrations",
+      "pulls objects toward Earth"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Temperature'?",
+    "answers": [
+      "travels faster than sound",
+      "resists motion",
+      "measure of hotness",
+      "a push or a pull"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gravity'?",
+    "answers": [
+      "attracts iron",
+      "distance divided by time",
+      "pulls objects toward Earth",
+      "travels faster than sound"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Force'?",
+    "answers": [
+      "distance divided by time",
+      "resists motion",
+      "measure of hotness",
+      "a push or a pull"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Energy'?",
+    "answers": [
+      "amount of matter",
+      "ability to do work",
+      "resists motion",
+      "measure of hotness"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Light'?",
+    "answers": [
+      "a push or a pull",
+      "travels faster than sound",
+      "distance divided by time",
+      "resists motion"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Sound'?",
+    "answers": [
+      "resists motion",
+      "travels through vibrations",
+      "amount of matter",
+      "a push or a pull"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Magnet'?",
+    "answers": [
+      "amount of matter",
+      "attracts iron",
+      "distance divided by time",
+      "measure of hotness"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Friction'?",
+    "answers": [
+      "travels through vibrations",
+      "distance divided by time",
+      "resists motion",
+      "attracts iron"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Speed'?",
+    "answers": [
+      "measure of hotness",
+      "amount of matter",
+      "resists motion",
+      "distance divided by time"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Mass'?",
+    "answers": [
+      "amount of matter",
+      "ability to do work",
+      "distance divided by time",
+      "pulls objects toward Earth"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Temperature'?",
+    "answers": [
+      "a push or a pull",
+      "pulls objects toward Earth",
+      "measure of hotness",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gravity'?",
+    "answers": [
+      "pulls objects toward Earth",
+      "resists motion",
+      "a push or a pull",
+      "ability to do work"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Force'?",
+    "answers": [
+      "measure of hotness",
+      "ability to do work",
+      "attracts iron",
+      "a push or a pull"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Energy'?",
+    "answers": [
+      "ability to do work",
+      "resists motion",
+      "amount of matter",
+      "measure of hotness"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Light'?",
+    "answers": [
+      "attracts iron",
+      "amount of matter",
+      "travels faster than sound",
+      "pulls objects toward Earth"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Sound'?",
+    "answers": [
+      "attracts iron",
+      "measure of hotness",
+      "travels through vibrations",
+      "amount of matter"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Magnet'?",
+    "answers": [
+      "attracts iron",
+      "amount of matter",
+      "travels through vibrations",
+      "measure of hotness"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Friction'?",
+    "answers": [
+      "measure of hotness",
+      "resists motion",
+      "distance divided by time",
+      "ability to do work"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Speed'?",
+    "answers": [
+      "pulls objects toward Earth",
+      "measure of hotness",
+      "distance divided by time",
+      "attracts iron"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Mass'?",
+    "answers": [
+      "travels faster than sound",
+      "resists motion",
+      "amount of matter",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Temperature'?",
+    "answers": [
+      "travels faster than sound",
+      "measure of hotness",
+      "resists motion",
+      "amount of matter"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gravity'?",
+    "answers": [
+      "travels faster than sound",
+      "ability to do work",
+      "amount of matter",
+      "pulls objects toward Earth"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Force'?",
+    "answers": [
+      "travels through vibrations",
+      "travels faster than sound",
+      "a push or a pull",
+      "resists motion"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Energy'?",
+    "answers": [
+      "attracts iron",
+      "ability to do work",
+      "travels through vibrations",
+      "distance divided by time"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Light'?",
+    "answers": [
+      "travels through vibrations",
+      "pulls objects toward Earth",
+      "resists motion",
+      "travels faster than sound"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Sound'?",
+    "answers": [
+      "travels faster than sound",
+      "a push or a pull",
+      "travels through vibrations",
+      "pulls objects toward Earth"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Magnet'?",
+    "answers": [
+      "attracts iron",
+      "resists motion",
+      "ability to do work",
+      "distance divided by time"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Friction'?",
+    "answers": [
+      "resists motion",
+      "amount of matter",
+      "measure of hotness",
+      "a push or a pull"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Speed'?",
+    "answers": [
+      "resists motion",
+      "distance divided by time",
+      "travels faster than sound",
+      "travels through vibrations"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Mass'?",
+    "answers": [
+      "a push or a pull",
+      "measure of hotness",
+      "amount of matter",
+      "attracts iron"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Temperature'?",
+    "answers": [
+      "resists motion",
+      "attracts iron",
+      "amount of matter",
+      "measure of hotness"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  }
+]

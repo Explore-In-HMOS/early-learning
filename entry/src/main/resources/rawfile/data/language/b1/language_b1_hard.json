@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "How do you say 'I would like to apply for the position of marketing manager' in Chinese?",
+    "answers": ["我想申请市场营销经理的职位", "我要做市场营销经理", "我是市场营销经理", "我喜欢市场营销"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Rúguǒ nǐ yǒu rènhé wèntí, qǐng suíshí liánxì wǒ' means 'If you have any questions, please contact me anytime'. The word for 'anytime' is ____.",
+    "answers": ["随时", "有时", "按时", "准时"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'resume' (CV)?",
+    "answers": ["简历", "履历", "个人简历", "自我介绍"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'interviewer' in Chinese is ____.",
+    "answers": ["面试官", "考官", "主考官", "面试员"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have five years of experience in this field' in Chinese?",
+    "answers": ["我在这个领域有五年经验", "我工作五年", "我五年经验", "我有经验五年"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de zhuānyè nénglì fēicháng chūsè' means 'His professional ability is very outstanding'. The word for 'professional' is ____.",
+    "answers": ["专业", "职业", "专门", "专长"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'tuánduì hézuò' mean?",
+    "answers": ["团队合作 (teamwork)", "团队精神 (team spirit)", "合作 (cooperation)", "配合 (coordination)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'leadership' is ____.",
+    "answers": ["领导能力", "领导力", "领袖才能", "带领能力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am confident that I can handle this job' in Chinese?",
+    "answers": ["我有信心能胜任这份工作", "我能工作", "我工作好", "我喜欢工作"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài gōngsī lǐ dānrèn zhòngyào zhíwù' means 'He holds an important position in the company'. The word for 'position' is ____.",
+    "answers": ["职务", "职位", "职业", "职能"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'promotion' (at work)?",
+    "answers": ["升职", "晋升", "提拔", "升级"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'resignation' in Chinese is ____.",
+    "answers": ["辞职", "离职", "退职", "辞退"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am considering resigning from my current job' in Chinese?",
+    "answers": ["我正在考虑辞去现在的工作", "我想辞职", "我要辞职", "我辞职"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de juécè duì gōngsī de fāzhǎn zhìguān zhòngyào' means 'His decision is crucial to the company's development'. The word for 'crucial' is ____.",
+    "answers": ["至关重要", "重要", "关键", "决定性"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xiàolǜ' mean in a business context?",
+    "answers": ["效率 (efficiency)", "效果 (effect)", "效益 (benefit)", "效能 (efficacy)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'budget' is ____.",
+    "answers": ["预算", "经费", "开支", "费用"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'We need to increase our market share' in Chinese?",
+    "answers": ["我们需要增加市场份额", "我们需要市场", "我们需要份额", "我们要市场"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de yǎnjīng lǐ shǎnshuò zhe xìngfú de guāngmáng' means 'Her eyes sparkled with happiness'. The word for 'sparkle' is ____.",
+    "answers": ["闪烁", "闪耀", "闪光", "发光"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'nostalgia'?",
+    "answers": ["怀旧", "乡愁", "思念", "回忆"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'frustration' in Chinese is ____.",
+    "answers": ["挫折", "挫败", "失败", "失落"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am deeply moved by your kindness' in Chinese?",
+    "answers": ["我被你的善良深深打动了", "你的善良很好", "我喜欢你的善良", "我感动"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de xīnqíng fùzá, bù zhī gāi rúhé biǎodá' means 'His feelings are complicated, he doesn't know how to express them'. The word for 'complicated' is ____.",
+    "answers": ["复杂", "纠结", "混乱", "矛盾"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'máo dùn' mean?",
+    "answers": ["矛盾 (contradiction)", "冲突 (conflict)", "问题 (problem)", "困难 (difficulty)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'tolerance' is ____.",
+    "answers": ["宽容", "容忍", "忍受", "耐心"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'We should respect different cultures' in Chinese?",
+    "answers": ["我们应该尊重不同的文化", "我们要文化不同", "文化不同尊重", "不同文化好"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhège shèhuì wèntí yǐnqǐ le guǎngfàn guānzhù' means 'This social issue has attracted widespread attention'. The word for 'issue' is ____.",
+    "answers": ["问题", "议题", "课题", "难题"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'equality'?",
+    "answers": ["平等", "公平", "公正", "均等"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'freedom' in Chinese is ____.",
+    "answers": ["自由", "自在", "自主", "独立"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'Everyone has the right to express their opinion' in Chinese?",
+    "answers": ["每个人都有权利表达自己的意见", "每个人有意见", "权利表达意见", "大家可以说"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de guāndiǎn yǔ zhòngbùtóng' means 'His point of view is different from others'. The word for 'point of view' is ____.",
+    "answers": ["观点", "看法", "见解", "意见"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'zhǔguān' mean?",
+    "answers": ["主观 (subjective)", "客观 (objective)", "主体 (subject)", "客体 (object)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'phenomenon' is ____.",
+    "answers": ["现象", "现像", "情况", "状态"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'From my perspective, this is not a good idea' in Chinese?",
+    "answers": ["从我的角度来看，这不是个好主意", "我认为不好", "我觉得不好", "这不是好主意"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de yánlùn zài shèjiāo méitǐ shàng yǐnqǐ le rèyì' means 'His remarks sparked heated discussion on social media'. The word for 'remarks' is ____.",
+    "answers": ["言论", "话语", "讲话", "说话"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'influence' (noun)?",
+    "answers": ["影响", "作用", "势力", "权势"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'trend' in Chinese is ____.",
+    "answers": ["趋势", "趋向", "走向", "动向"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'This trend is likely to continue' in Chinese?",
+    "answers": ["这种趋势很可能会持续下去", "趋势继续", "可能持续", "这种会继续"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de chénggōng bù shì ǒurán de' means 'His success is not accidental'. The word for 'accidental' is ____.",
+    "answers": ["偶然", "偶尔", "意外", "突然"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bìrán' mean?",
+    "answers": ["必然 (inevitable)", "必须 (must)", "必要 (necessary)", "必需 (essential)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'potential' (noun) is ____.",
+    "answers": ["潜力", "潜能", "可能", "能力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'We should tap into our potential' in Chinese?",
+    "answers": ["我们应该挖掘自己的潜力", "我们要潜力", "挖掘潜力", "用潜力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de yǎnjīng lǐ tòulù chū yī sī bēi'āi' means 'A trace of sadness showed in his eyes'. The word for 'sadness' is ____.",
+    "answers": ["悲哀", "悲伤", "悲痛", "伤心"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'compromise'?",
+    "answers": ["妥协", "让步", "和解", "折中"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'negotiation' in Chinese is ____.",
+    "answers": ["谈判", "协商", "商议", "洽谈"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'We reached a compromise after long negotiations' in Chinese?",
+    "answers": ["经过长时间的谈判，我们达成了妥协", "我们谈判了", "我们妥协了", "长时间谈判后妥协"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de xíngwéi wéifǎn le gōngsī de guīdìng' means 'His behavior violated company regulations'. The word for 'violate' is ____.",
+    "answers": ["违反", "违背", "违抗", "违犯"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'chéngfá' mean?",
+    "answers": ["惩罚 (punishment)", "奖励 (reward)", "处罚 (penalty)", "处分 (disciplinary action)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'justice' is ____.",
+    "answers": ["正义", "公正", "公平", "公道"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'Everyone deserves fair treatment' in Chinese?",
+    "answers": ["每个人都应该得到公平对待", "大家公平", "公平对待每个人", "人要公平"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de cúnzài duì wǒmen lái shuō yìyì zhòngdà' means 'His existence is of great significance to us'. The word for 'significance' is ____.",
+    "answers": ["意义", "意思", "价值", "重要"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

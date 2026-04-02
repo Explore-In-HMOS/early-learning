@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "What is 46 + 14?",
+    "answers": [
+      "57",
+      "63",
+      "60",
+      "62"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 25 + 17?",
+    "answers": [
+      "44",
+      "42",
+      "38",
+      "45"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 26 - 2?",
+    "answers": [
+      "27",
+      "24",
+      "28",
+      "20"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 9 × 4?",
+    "answers": [
+      "39",
+      "36",
+      "38",
+      "35"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 40 + 12?",
+    "answers": [
+      "55",
+      "54",
+      "49",
+      "52"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 29 + 15?",
+    "answers": [
+      "43",
+      "47",
+      "45",
+      "44"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 48 - 10?",
+    "answers": [
+      "38",
+      "35",
+      "42",
+      "41"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 3 × 4?",
+    "answers": [
+      "9",
+      "10",
+      "12",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 30 + 15?",
+    "answers": [
+      "46",
+      "45",
+      "41",
+      "49"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 31 + 9?",
+    "answers": [
+      "36",
+      "38",
+      "43",
+      "40"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 29 - 5?",
+    "answers": [
+      "26",
+      "28",
+      "22",
+      "24"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 2 × 3?",
+    "answers": [
+      "6",
+      "2",
+      "3",
+      "9"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 33 + 4?",
+    "answers": [
+      "38",
+      "37",
+      "36",
+      "41"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 27 + 17?",
+    "answers": [
+      "44",
+      "46",
+      "41",
+      "48"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 26 - 1?",
+    "answers": [
+      "24",
+      "23",
+      "25",
+      "28"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 5 × 5?",
+    "answers": [
+      "25",
+      "24",
+      "28",
+      "27"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 13 + 6?",
+    "answers": [
+      "19",
+      "18",
+      "21",
+      "20"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 10 + 19?",
+    "answers": [
+      "29",
+      "27",
+      "31",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 17 - 10?",
+    "answers": [
+      "7",
+      "10",
+      "9",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 6 × 3?",
+    "answers": [
+      "14",
+      "18",
+      "16",
+      "22"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 39 + 12?",
+    "answers": [
+      "48",
+      "54",
+      "50",
+      "51"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 41 + 6?",
+    "answers": [
+      "45",
+      "46",
+      "49",
+      "47"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 34 - 12?",
+    "answers": [
+      "26",
+      "22",
+      "23",
+      "21"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 3 × 5?",
+    "answers": [
+      "15",
+      "13",
+      "18",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 48 + 2?",
+    "answers": [
+      "53",
+      "51",
+      "47",
+      "50"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 30 + 16?",
+    "answers": [
+      "42",
+      "48",
+      "44",
+      "46"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 15 - 14?",
+    "answers": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 4 × 2?",
+    "answers": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 38 + 12?",
+    "answers": [
+      "47",
+      "50",
+      "48",
+      "53"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 40 + 16?",
+    "answers": [
+      "59",
+      "53",
+      "54",
+      "56"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 18 - 14?",
+    "answers": [
+      "7",
+      "0",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 5 × 3?",
+    "answers": [
+      "13",
+      "11",
+      "15",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 29 + 16?",
+    "answers": [
+      "45",
+      "48",
+      "49",
+      "47"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 12 + 19?",
+    "answers": [
+      "31",
+      "28",
+      "34",
+      "33"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 47 - 1?",
+    "answers": [
+      "45",
+      "49",
+      "46",
+      "48"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 9 × 4?",
+    "answers": [
+      "36",
+      "35",
+      "39",
+      "32"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 26 + 7?",
+    "answers": [
+      "31",
+      "34",
+      "35",
+      "33"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 36 + 15?",
+    "answers": [
+      "48",
+      "49",
+      "54",
+      "51"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 28 - 13?",
+    "answers": [
+      "11",
+      "16",
+      "15",
+      "13"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 8 × 2?",
+    "answers": [
+      "19",
+      "16",
+      "20",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 33 + 9?",
+    "answers": [
+      "38",
+      "39",
+      "42",
+      "45"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 35 + 18?",
+    "answers": [
+      "55",
+      "57",
+      "56",
+      "53"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 29 - 1?",
+    "answers": [
+      "26",
+      "32",
+      "25",
+      "28"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 5 × 4?",
+    "answers": [
+      "22",
+      "20",
+      "19",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 19 + 12?",
+    "answers": [
+      "31",
+      "30",
+      "28",
+      "29"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 22 + 5?",
+    "answers": [
+      "28",
+      "25",
+      "27",
+      "29"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 25 - 5?",
+    "answers": [
+      "20",
+      "22",
+      "23",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 5 × 4?",
+    "answers": [
+      "22",
+      "18",
+      "20",
+      "17"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 12 + 6?",
+    "answers": [
+      "18",
+      "21",
+      "20",
+      "15"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 23 + 20?",
+    "answers": [
+      "47",
+      "46",
+      "43",
+      "40"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  }
+]

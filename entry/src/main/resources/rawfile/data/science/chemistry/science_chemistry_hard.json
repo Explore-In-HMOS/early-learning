@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A science book describes the smallest part of an element.'?",
+    "answers": [
+      "Gas",
+      "Atom",
+      "Liquid",
+      "Solid"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Two hydrogen atoms join one oxygen atom.'?",
+    "answers": [
+      "Reaction",
+      "Solid",
+      "Evaporation",
+      "Molecule"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An ice cube keeps its shape.'?",
+    "answers": [
+      "Atom",
+      "Molecule",
+      "Solid",
+      "Liquid"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Water takes the shape of a cup.'?",
+    "answers": [
+      "Liquid",
+      "Condensation",
+      "Molecule",
+      "Atom"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Steam spreads through a room.'?",
+    "answers": [
+      "Gas",
+      "Reaction",
+      "Liquid",
+      "Mixture"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A puddle dries in the sun.'?",
+    "answers": [
+      "Condensation",
+      "Evaporation",
+      "Mixture",
+      "Solution"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Water droplets form on a cold glass.'?",
+    "answers": [
+      "Condensation",
+      "Atom",
+      "Molecule",
+      "Evaporation"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Sand and salt are stirred together.'?",
+    "answers": [
+      "Condensation",
+      "Gas",
+      "Mixture",
+      "Solid"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Sugar dissolves evenly in tea.'?",
+    "answers": [
+      "Solution",
+      "Gas",
+      "Molecule",
+      "Reaction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Vinegar and baking soda bubble together.'?",
+    "answers": [
+      "Mixture",
+      "Solid",
+      "Solution",
+      "Reaction"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A science book describes the smallest part of an element.'?",
+    "answers": [
+      "Molecule",
+      "Gas",
+      "Evaporation",
+      "Atom"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Two hydrogen atoms join one oxygen atom.'?",
+    "answers": [
+      "Molecule",
+      "Solution",
+      "Liquid",
+      "Gas"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An ice cube keeps its shape.'?",
+    "answers": [
+      "Solution",
+      "Molecule",
+      "Solid",
+      "Reaction"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Water takes the shape of a cup.'?",
+    "answers": [
+      "Reaction",
+      "Liquid",
+      "Solution",
+      "Evaporation"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Steam spreads through a room.'?",
+    "answers": [
+      "Gas",
+      "Mixture",
+      "Solid",
+      "Liquid"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A puddle dries in the sun.'?",
+    "answers": [
+      "Solution",
+      "Atom",
+      "Evaporation",
+      "Mixture"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Water droplets form on a cold glass.'?",
+    "answers": [
+      "Condensation",
+      "Evaporation",
+      "Liquid",
+      "Atom"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Sand and salt are stirred together.'?",
+    "answers": [
+      "Solution",
+      "Liquid",
+      "Mixture",
+      "Evaporation"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Sugar dissolves evenly in tea.'?",
+    "answers": [
+      "Evaporation",
+      "Solid",
+      "Atom",
+      "Solution"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Vinegar and baking soda bubble together.'?",
+    "answers": [
+      "Condensation",
+      "Molecule",
+      "Reaction",
+      "Atom"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A science book describes the smallest part of an element.'?",
+    "answers": [
+      "Atom",
+      "Liquid",
+      "Molecule",
+      "Solution"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Two hydrogen atoms join one oxygen atom.'?",
+    "answers": [
+      "Gas",
+      "Solid",
+      "Reaction",
+      "Molecule"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An ice cube keeps its shape.'?",
+    "answers": [
+      "Evaporation",
+      "Atom",
+      "Liquid",
+      "Solid"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Water takes the shape of a cup.'?",
+    "answers": [
+      "Liquid",
+      "Molecule",
+      "Solution",
+      "Reaction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Steam spreads through a room.'?",
+    "answers": [
+      "Atom",
+      "Gas",
+      "Solid",
+      "Mixture"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A puddle dries in the sun.'?",
+    "answers": [
+      "Molecule",
+      "Atom",
+      "Evaporation",
+      "Liquid"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Water droplets form on a cold glass.'?",
+    "answers": [
+      "Mixture",
+      "Liquid",
+      "Gas",
+      "Condensation"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Sand and salt are stirred together.'?",
+    "answers": [
+      "Atom",
+      "Liquid",
+      "Condensation",
+      "Mixture"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Sugar dissolves evenly in tea.'?",
+    "answers": [
+      "Condensation",
+      "Reaction",
+      "Liquid",
+      "Solution"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Vinegar and baking soda bubble together.'?",
+    "answers": [
+      "Reaction",
+      "Gas",
+      "Condensation",
+      "Solution"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A science book describes the smallest part of an element.'?",
+    "answers": [
+      "Solid",
+      "Atom",
+      "Solution",
+      "Condensation"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Two hydrogen atoms join one oxygen atom.'?",
+    "answers": [
+      "Mixture",
+      "Solution",
+      "Molecule",
+      "Reaction"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An ice cube keeps its shape.'?",
+    "answers": [
+      "Reaction",
+      "Condensation",
+      "Solid",
+      "Evaporation"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Water takes the shape of a cup.'?",
+    "answers": [
+      "Mixture",
+      "Atom",
+      "Gas",
+      "Liquid"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Steam spreads through a room.'?",
+    "answers": [
+      "Solid",
+      "Molecule",
+      "Evaporation",
+      "Gas"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A puddle dries in the sun.'?",
+    "answers": [
+      "Gas",
+      "Mixture",
+      "Evaporation",
+      "Condensation"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Water droplets form on a cold glass.'?",
+    "answers": [
+      "Solid",
+      "Gas",
+      "Condensation",
+      "Solution"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Sand and salt are stirred together.'?",
+    "answers": [
+      "Atom",
+      "Gas",
+      "Mixture",
+      "Molecule"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Sugar dissolves evenly in tea.'?",
+    "answers": [
+      "Solution",
+      "Condensation",
+      "Evaporation",
+      "Gas"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Vinegar and baking soda bubble together.'?",
+    "answers": [
+      "Gas",
+      "Condensation",
+      "Reaction",
+      "Atom"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'A science book describes the smallest part of an element.'?",
+    "answers": [
+      "Solution",
+      "Atom",
+      "Evaporation",
+      "Gas"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Two hydrogen atoms join one oxygen atom.'?",
+    "answers": [
+      "Atom",
+      "Reaction",
+      "Solution",
+      "Molecule"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'An ice cube keeps its shape.'?",
+    "answers": [
+      "Molecule",
+      "Reaction",
+      "Liquid",
+      "Solid"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Water takes the shape of a cup.'?",
+    "answers": [
+      "Liquid",
+      "Condensation",
+      "Molecule",
+      "Reaction"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Steam spreads through a room.'?",
+    "answers": [
+      "Mixture",
+      "Molecule",
+      "Solid",
+      "Gas"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'A puddle dries in the sun.'?",
+    "answers": [
+      "Condensation",
+      "Evaporation",
+      "Liquid",
+      "Solid"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Water droplets form on a cold glass.'?",
+    "answers": [
+      "Liquid",
+      "Molecule",
+      "Solution",
+      "Condensation"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Sand and salt are stirred together.'?",
+    "answers": [
+      "Solid",
+      "Mixture",
+      "Reaction",
+      "Condensation"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which term matches this example: 'Sugar dissolves evenly in tea.'?",
+    "answers": [
+      "Solid",
+      "Solution",
+      "Gas",
+      "Liquid"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which term matches this example: 'Vinegar and baking soda bubble together.'?",
+    "answers": [
+      "Reaction",
+      "Molecule",
+      "Atom",
+      "Solution"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

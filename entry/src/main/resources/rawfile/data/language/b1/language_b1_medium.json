@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "How do you say 'I have been working here for five years' in Chinese?",
+    "answers": ["我在这里工作五年了", "我工作五年在这里", "五年我在这里工作", "我在这里五年工作"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Rúguǒ nǐ yǒu shíjiān, wǒmen kěyǐ yìqǐ hē kāfēi' means 'If you have time, we can have coffee together'. The word for 'together' is ____.",
+    "answers": ["一起", "一块儿", "一同", "共同"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'salary'?",
+    "answers": ["工资", "薪水", "收入", "报酬"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'colleague' in Chinese is ____.",
+    "answers": ["同事", "同学", "伙伴", "同伴"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am not sure if he will come' in Chinese?",
+    "answers": ["我不确定他会不会来", "我不知道他来不来", "他可能来", "他一定来"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā bùjǐn cōngmíng, érqiě fēicháng nǔlì' means 'He is not only smart, but also very hardworking'. The word for 'hardworking' is ____.",
+    "answers": ["努力", "用功", "勤奋", "刻苦"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'jīnglǐ' mean in a company context?",
+    "answers": ["经理 (manager)", "经历 (experience)", "经常 (often)", "经过 (pass by)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'meeting' (business) is ____.",
+    "answers": ["会议", "开会", "会见", "会面"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I would like to book a flight to Shanghai' in Chinese?",
+    "answers": ["我想订一张去上海的机票", "我要去上海", "我买机票", "我订上海机票"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè cì lǚxíng gěi wǒ liú xià le shēn kè de yìnxiàng' means 'This trip left a deep impression on me'. The word for 'trip' is ____.",
+    "answers": ["旅行", "旅游", "游玩", "出行"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'passport'?",
+    "answers": ["护照", "签证", "身份证", "户口本"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'visa' in Chinese is ____.",
+    "answers": ["签证", "护照", "签注", "入镜证"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am very excited about the trip' in Chinese?",
+    "answers": ["我对这次旅行感到很兴奋", "我旅行很兴奋", "我兴奋旅行", "旅行让我兴奋"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā yìzhí zài nǔlì xuéxí Zhōngwén' means 'He has been studying Chinese diligently'. The word for 'diligently' is ____.",
+    "answers": ["努力", "勤奋", "刻苦", "用功"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'dānxīn' mean?",
+    "answers": ["担心 (to worry)", "关心 (to care)", "放心 (to rest assured)", "开心 (happy)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'opportunity' is ____.",
+    "answers": ["机会", "机遇", "时机", "良机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am used to getting up early' in Chinese?",
+    "answers": ["我习惯早起", "我喜欢早起", "我要早起", "我会早起"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de jiànyì duì wǒmen hěn yǒu bāngzhù' means 'His suggestion is very helpful to us'. The word for 'helpful' is ____.",
+    "answers": ["有帮助", "有用", "有效", "有利"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'environment'?",
+    "answers": ["环境", "周围", "条件", "情况"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'pollution' in Chinese is ____.",
+    "answers": ["污染", "弄脏", "污浊", "染污"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am worried about the exam results' in Chinese?",
+    "answers": ["我担心考试结果", "我害怕考试", "我不担心考试", "考试结果很好"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de tàidù fēicháng rènzhēn' means 'His attitude is very serious'. The word for 'attitude' is ____.",
+    "answers": ["态度", "看法", "观点", "意见"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bìyè' mean?",
+    "answers": ["毕业 (graduate)", "考试 (exam)", "学习 (study)", "上学 (attend school)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'career' is ____.",
+    "answers": ["事业", "职业", "工作", "专业"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am looking forward to working with you' in Chinese?",
+    "answers": ["我期待和你一起工作", "我想和你工作", "我要和你工作", "我和你工作"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de yǎnjiǎng fēicháng jīngcǎi' means 'His speech was very wonderful'. The word for 'speech' is ____.",
+    "answers": ["演讲", "讲话", "发言", "演说"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'audience'?",
+    "answers": ["观众", "听众", "受众", "看众"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to influence' in Chinese is ____.",
+    "answers": ["影响", "作用", "感动", "感染"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I don't mind if you smoke' in Chinese?",
+    "answers": ["我不介意你抽烟", "我介意你抽烟", "你不要抽烟", "你可以抽烟"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de shēngyīn hěn dòngtīng' means 'Her voice is very pleasant'. The word for 'pleasant to hear' is ____.",
+    "answers": ["动听", "好听", "悦耳", "动人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yǒuhǎo' mean?",
+    "answers": ["友好 (friendly)", "朋友 (friend)", "友谊 (friendship)", "友善 (kind)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'discussion' is ____.",
+    "answers": ["讨论", "议论", "商讨", "商议"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I agree with you to some extent' in Chinese?",
+    "answers": ["我在某种程度上同意你", "我完全同意你", "我不同意你", "我同意你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de xìnggé hěn kāilǎng' means 'His personality is very cheerful'. The word for 'personality' is ____.",
+    "answers": ["性格", "个性", "品格", "品行"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'sense of humor'?",
+    "answers": ["幽默感", "趣味", "幽默", "风趣"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to apologize' in Chinese is ____.",
+    "answers": ["道歉", "抱歉", "对不起", "赔礼"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I feel very lonely in a foreign country' in Chinese?",
+    "answers": ["在国外我感到很孤独", "我孤独在国外", "国外我孤独", "我很孤独"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de biǎodá nénglì hěn qiáng' means 'His ability to express himself is very strong'. The word for 'ability' is ____.",
+    "answers": ["能力", "才能", "本领", "本事"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yōudiǎn' mean?",
+    "answers": ["优点 (strength/advantage)", "缺点 (weakness)", "优势 (advantage)", "长处 (strong point)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'disadvantage' is ____.",
+    "answers": ["缺点", "劣势", "短处", "不足"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am considering changing my job' in Chinese?",
+    "answers": ["我在考虑换工作", "我想换工作", "我要换工作", "我换工作"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā gěi wǒmen tígōng le hěnduō bāngzhù' means 'He provided us with a lot of help'. The word for 'provide' is ____.",
+    "answers": ["提供", "供给", "给予", "给"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'support' (verb)?",
+    "answers": ["支持", "支援", "帮助", "赞助"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'to encourage' in Chinese is ____.",
+    "answers": ["鼓励", "激励", "鼓舞", "勉励"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'No matter what happens, I will support you' in Chinese?",
+    "answers": ["无论发生什么，我都会支持你", "如果发生什么，我支持你", "发生什么，我支持你", "我支持你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de chénggōng guīyú tā de nǔlì' means 'His success is due to his hard work'. The word for 'due to' is ____.",
+    "answers": ["归于", "因为", "由于", "源于"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'fàngsōng' mean?",
+    "answers": ["放松 (to relax)", "放轻松 (take it easy)", "轻松 (easy)", "松懈 (slack)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'stress' (pressure) is ____.",
+    "answers": ["压力", "紧张", "负担", "重压"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I need to relax this weekend' in Chinese?",
+    "answers": ["我这个周末需要放松", "我周末放松", "我周末需要休息", "我周末玩"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de jiànkāng zhuàngkuàng yǒu suǒ hǎozhuǎn' means 'His health condition has improved'. The word for 'improve' is ____.",
+    "answers": ["好转", "改善", "变好", "进步"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

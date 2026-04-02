@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'Monday'?",
+    "answers": ["星期一", "星期二", "星期三", "星期四"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ měitiān qī diǎn qǐchuáng' means 'I wake up at 7 every day'. The word for 'every day' is ____.",
+    "answers": ["每天", "天天", "每日", "一天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'sunny' in Chinese?",
+    "answers": ["晴天", "雨天", "雪天", "阴天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'breakfast' is ____.",
+    "answers": ["早餐", "午餐", "晚餐", "夜宵"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to work'?",
+    "answers": ["工作", "休息", "学习", "玩耍"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jīntiān tiānqì hěn hǎo' means 'The weather is good today'. The word for 'weather' is ____.",
+    "answers": ["天气", "气候", "温度", "气象"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'coffee'?",
+    "answers": ["咖啡", "茶", "水", "果汁"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'evening' or 'night' is ____.",
+    "answers": ["晚上", "早上", "中午", "下午"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I like to read books' in Chinese?",
+    "answers": ["我喜欢看书", "我喜欢写字", "我喜欢听音乐", "我喜欢看电影"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'restaurant' is ____.",
+    "answers": ["餐厅", "食堂", "饭店", "酒店"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'cold' (weather)?",
+    "answers": ["冷", "热", "凉", "暖"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài Běijīng gōngzuò' means 'He works in Beijing'. The word for 'in/at' is ____.",
+    "answers": ["在", "到", "从", "去"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'bicycle'?",
+    "answers": ["自行车", "汽车", "火车", "飞机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '12' in Chinese is ____.",
+    "answers": ["十二", "二十", "一十二", "二一"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am busy' in Chinese?",
+    "answers": ["我很忙", "我不忙", "我忙", "我没空"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'supermarket' is ____.",
+    "answers": ["超市", "市场", "商店", "商场"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to watch TV'?",
+    "answers": ["看电视", "看电影", "看电脑", "看书"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒmen zhōumò qù gōngyuán' means 'We go to the park on weekends'. The word for 'weekend' is ____.",
+    "answers": ["周末", "星期天", "周六", "周日"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'orange' (fruit)?",
+    "answers": ["橘子", "苹果", "香蕉", "草莓"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to run' is ____.",
+    "answers": ["跑", "走", "跳", "踢"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'What time is it?' in Chinese?",
+    "answers": ["几点了", "什么时候", "多长时间", "几点钟"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'January' is ____.",
+    "answers": ["一月", "二月", "三月", "四月"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to sing'?",
+    "answers": ["唱歌", "跳舞", "听歌", "写歌"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā hěn piàoliang' means 'She is very beautiful'. The word for 'beautiful' is ____.",
+    "answers": ["漂亮", "好看", "美", "帅"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'hospital'?",
+    "answers": ["医院", "诊所", "药店", "医生"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'noodles' in Chinese is ____.",
+    "answers": ["面条", "米饭", "包子", "饺子"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have a question' in Chinese?",
+    "answers": ["我有一个问题", "我有问题", "我问一个问题", "我的问题"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'subway' is ____.",
+    "answers": ["地铁", "火车", "公交车", "出租车"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'hot' (spicy)?",
+    "answers": ["辣", "热", "烫", "辛"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài nǎlǐ?' means 'Where is he?' The word for 'where' is ____.",
+    "answers": ["哪里", "哪儿", "什么地方", "何处"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'panda'?",
+    "answers": ["熊猫", "猫熊", "熊", "猫"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '50' in Chinese is ____.",
+    "answers": ["五十", "十五", "五零", "半百"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am learning Chinese' in Chinese?",
+    "answers": ["我正在学中文", "我学中文", "我要学中文", "我喜欢学中文"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'teacher' is ____.",
+    "answers": ["老师", "学生", "校长", "教授"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to cook'?",
+    "answers": ["做饭", "吃饭", "买菜", "洗碗"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhège duōshǎo qián?' means 'How much is this?' The word for 'this' is ____.",
+    "answers": ["这个", "那个", "哪个", "这些"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'cinema'?",
+    "answers": ["电影院", "剧院", "影院", "戏院"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'yogurt' in Chinese is ____.",
+    "answers": ["酸奶", "牛奶", "奶酪", "奶油"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'He is a doctor' in Chinese?",
+    "answers": ["他是医生", "他是护士", "他是老师", "他是律师"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'airport' is ____.",
+    "answers": ["机场", "飞机场", "航站楼", "火车站"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to swim'?",
+    "answers": ["游泳", "跑步", "打球", "健身"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài chī wǔfàn' means 'He is eating lunch'. The word for 'lunch' is ____.",
+    "answers": ["午饭", "早餐", "晚餐", "宵夜"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'beer'?",
+    "answers": ["啤酒", "白酒", "红酒", "黄酒"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '100' in Chinese is ____.",
+    "answers": ["一百", "百", "一佰", "十十"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I love you' in Chinese?",
+    "answers": ["我爱你", "我喜欢你", "我疼你", "我想你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'milk' is ____.",
+    "answers": ["牛奶", "酸奶", "奶粉", "奶酪"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to dance'?",
+    "answers": ["跳舞", "唱歌", "表演", "运动"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jīntiān xīngqī tiān' means 'Today is Sunday'. The word for 'Sunday' is ____.",
+    "answers": ["星期天", "星期六", "星期五", "星期一"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'hotel'?",
+    "answers": ["酒店", "旅馆", "宾馆", "饭店"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'sweet' in Chinese is ____.",
+    "answers": ["甜", "酸", "苦", "辣"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Carrot",
+      "Bread",
+      "Apple",
+      "Fish"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Cheese",
+      "Banana",
+      "Potato",
+      "Egg"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Fish",
+      "Bread",
+      "Cheese",
+      "Potato"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Rice",
+      "Carrot",
+      "Fish",
+      "Apple"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Bread",
+      "Orange",
+      "Egg",
+      "Milk"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Potato",
+      "Milk",
+      "Banana",
+      "Egg"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Orange",
+      "Rice",
+      "Cheese",
+      "Carrot"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Orange",
+      "Rice",
+      "Milk",
+      "Carrot"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Carrot",
+      "Orange",
+      "Apple",
+      "Fish"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Orange",
+      "Fish",
+      "Banana",
+      "Tomato"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Carrot",
+      "Milk",
+      "Rice",
+      "Orange"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Potato",
+      "Rice",
+      "Milk",
+      "Banana"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Rice",
+      "Bread",
+      "Carrot",
+      "Apple"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Milk",
+      "Cheese",
+      "Potato",
+      "Banana"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Bread",
+      "Tomato",
+      "Carrot",
+      "Potato"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Carrot",
+      "Milk",
+      "Rice",
+      "Bread"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Orange",
+      "Egg",
+      "Bread",
+      "Milk"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Fish",
+      "Milk",
+      "Carrot",
+      "Bread"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Cheese",
+      "Fish",
+      "Banana",
+      "Orange"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Milk",
+      "Potato",
+      "Rice",
+      "Apple"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Cheese",
+      "Bread",
+      "Orange",
+      "Fish"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Egg",
+      "Tomato",
+      "Bread",
+      "Banana"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Carrot",
+      "Cheese",
+      "Tomato",
+      "Orange"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Rice",
+      "Banana",
+      "Apple",
+      "Potato"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Apple",
+      "Egg",
+      "Carrot",
+      "Cheese"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Bread",
+      "Tomato",
+      "Cheese",
+      "Banana"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Banana",
+      "Bread",
+      "Apple",
+      "Cheese"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Cheese",
+      "Banana",
+      "Carrot",
+      "Bread"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Egg",
+      "Banana",
+      "Carrot",
+      "Cheese"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Egg",
+      "Fish",
+      "Apple",
+      "Milk"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Potato",
+      "Cheese",
+      "Egg",
+      "Fish"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Carrot",
+      "Rice",
+      "Apple",
+      "Cheese"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Carrot",
+      "Fish",
+      "Cheese",
+      "Orange"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Apple",
+      "Banana",
+      "Tomato",
+      "Cheese"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Cheese",
+      "Orange",
+      "Fish",
+      "Egg"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Orange",
+      "Potato",
+      "Apple",
+      "Egg"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Egg",
+      "Apple",
+      "Tomato",
+      "Fish"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Banana",
+      "Tomato",
+      "Potato",
+      "Rice"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Potato",
+      "Carrot",
+      "Milk",
+      "Bread"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Carrot",
+      "Bread",
+      "Milk",
+      "Rice"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Apple",
+      "Egg",
+      "Cheese",
+      "Tomato"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Milk",
+      "Apple",
+      "Banana",
+      "Rice"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Dairy' category?",
+    "answers": [
+      "Egg",
+      "Orange",
+      "Cheese",
+      "Fish"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Grain' category?",
+    "answers": [
+      "Rice",
+      "Milk",
+      "Banana",
+      "Egg"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Protein' category?",
+    "answers": [
+      "Banana",
+      "Fish",
+      "Cheese",
+      "Potato"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Cheese",
+      "Tomato",
+      "Orange",
+      "Milk"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Milk",
+      "Orange",
+      "Rice",
+      "Tomato"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Vegetable' category?",
+    "answers": [
+      "Potato",
+      "Fish",
+      "Apple",
+      "Milk"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Egg",
+      "Milk",
+      "Apple",
+      "Potato"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which food is usually in the 'Fruit' category?",
+    "answers": [
+      "Banana",
+      "Bread",
+      "Potato",
+      "Carrot"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

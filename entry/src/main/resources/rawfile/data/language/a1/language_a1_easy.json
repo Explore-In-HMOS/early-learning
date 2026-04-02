@@ -1,0 +1,352 @@
+[
+  {
+    "type": 1,
+    "description": "Complete the greeting: 'Nǐ hǎo' in Chinese characters is ____.",
+    "answers": ["你好", "您好", "你们好", "你好吗"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'thank you' in Chinese?",
+    "answers": ["谢谢", "不客气", "对不起", "没关系"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '1' in Chinese is ____.",
+    "answers": ["一", "二", "三", "四"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'mother'?",
+    "answers": ["妈妈", "爸爸", "哥哥", "姐姐"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The phrase 'wǒ jiào...' means 'My name is...' in Chinese. The character for 'I' is ____.",
+    "answers": ["我", "你", "他", "她"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which character means 'big'?",
+    "answers": ["大", "小", "多", "少"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "To say 'goodbye' in Chinese, you say ____.",
+    "answers": ["再见", "你好", "谢谢", "对不起"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'water'?",
+    "answers": ["水", "火", "木", "土"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'two' is ____.",
+    "answers": ["二", "三", "四", "五"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'yes' or 'to be' in Chinese?",
+    "answers": ["是", "不是", "在", "有"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese character for 'person' is ____.",
+    "answers": ["人", "入", "八", "大"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bàba' mean?",
+    "answers": ["爸爸 (father)", "妈妈 (mother)", "哥哥 (elder brother)", "姐姐 (elder sister)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '3' in Chinese is ____.",
+    "answers": ["三", "四", "五", "六"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'good'?",
+    "answers": ["好", "坏", "大", "小"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'mouth' is ____.",
+    "answers": ["口", "日", "月", "田"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'you' (informal) in Chinese?",
+    "answers": ["你", "我", "他", "她"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'mountain' is ____.",
+    "answers": ["山", "水", "火", "木"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'sun' or 'day'?",
+    "answers": ["日", "月", "星", "云"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'moon' is ____.",
+    "answers": ["月", "日", "山", "水"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'small'?",
+    "answers": ["小", "大", "少", "多"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '4' in Chinese is ____.",
+    "answers": ["四", "五", "六", "七"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'hello' politely (to an elder)?",
+    "answers": ["您好", "你好", "你们好", "大家好"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'fire' is ____.",
+    "answers": ["火", "水", "木", "土"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xièxie' mean?",
+    "answers": ["谢谢 (thank you)", "再见 (goodbye)", "对不起 (sorry)", "没关系 (it's ok)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'tree' or 'wood' is ____.",
+    "answers": ["木", "林", "森", "本"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which character means 'three'?",
+    "answers": ["三", "四", "五", "六"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '5' in Chinese is ____.",
+    "answers": ["五", "六", "七", "八"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am...' in Chinese?",
+    "answers": ["我是...", "你是...", "他是...", "她是..."],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'heart' is ____.",
+    "answers": ["心", "必", "思", "想"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'zàijiàn' mean?",
+    "answers": ["再见 (goodbye)", "你好 (hello)", "谢谢 (thanks)", "对不起 (sorry)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'middle' or 'center' is ____.",
+    "answers": ["中", "国", "人", "心"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'country'?",
+    "answers": ["国", "家", "园", "城"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '6' in Chinese is ____.",
+    "answers": ["六", "七", "八", "九"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'he' in Chinese?",
+    "answers": ["他", "她", "它", "你"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'sky' or 'heaven' is ____.",
+    "answers": ["天", "地", "人", "和"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'tā' mean? (context: can be he or she)",
+    "answers": ["他/她 (he/she)", "你 (you)", "我 (I)", "它 (it)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'earth' or 'ground' is ____.",
+    "answers": ["地", "土", "田", "场"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to have'?",
+    "answers": ["有", "没", "在", "是"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '7' in Chinese is ____.",
+    "answers": ["七", "八", "九", "十"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'we' in Chinese?",
+    "answers": ["我们", "你们", "他们", "她们"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'son' is ____.",
+    "answers": ["子", "儿", "女", "孩"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'nǚ' mean?",
+    "answers": ["女 (woman/female)", "男 (man/male)", "子 (son)", "孩 (child)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'man' or 'male' is ____.",
+    "answers": ["男", "女", "子", "父"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to drink'?",
+    "answers": ["喝", "吃", "咬", "吸"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '8' in Chinese is ____.",
+    "answers": ["八", "九", "十", "百"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'today' in Chinese?",
+    "answers": ["今天", "明天", "昨天", "后天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'up' or 'above' is ____.",
+    "answers": ["上", "下", "左", "右"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xià' mean?",
+    "answers": ["下 (down)", "上 (up)", "左 (left)", "右 (right)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'door' is ____.",
+    "answers": ["门", "口", "窗", "户"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'car'?",
+    "answers": ["车", "马", "船", "机"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

@@ -1,0 +1,592 @@
+[
+  {
+    "type": 1,
+    "description": "If x = 1, what is 2x - 3?",
+    "answers": [
+      "-1",
+      "1",
+      "0",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 1² - 2²?",
+    "answers": [
+      "2",
+      "-3",
+      "6",
+      "1"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 3, what is 3x² + 2x + 1?",
+    "answers": [
+      "42",
+      "34",
+      "40",
+      "38"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is r² when r = 10?",
+    "answers": [
+      "91",
+      "94",
+      "100",
+      "103"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the supplementary angle of 135°?",
+    "answers": [
+      "37",
+      "45",
+      "50",
+      "42"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 3, what is 5x - 8?",
+    "answers": [
+      "7",
+      "15",
+      "11",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 1² - 2²?",
+    "answers": [
+      "-3",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -6, what is 3x² + 2x + 1?",
+    "answers": [
+      "95",
+      "89",
+      "91",
+      "97"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is r² when r = 3?",
+    "answers": [
+      "12",
+      "9",
+      "16",
+      "17"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the supplementary angle of 45°?",
+    "answers": [
+      "129",
+      "132",
+      "128",
+      "135"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 9, what is 1x - 7?",
+    "answers": [
+      "9",
+      "0",
+      "4",
+      "2"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 9² - 19²?",
+    "answers": [
+      "-280"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 5, what is 3x² + 2x + 1?",
+    "answers": [
+      "81",
+      "80",
+      "86",
+      "95"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is r² when r = 5?",
+    "answers": [
+      "31",
+      "28",
+      "27",
+      "25"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the supplementary angle of 90°?",
+    "answers": [
+      "98",
+      "99",
+      "90",
+      "86"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 3, what is 4x - 9?",
+    "answers": [
+      "10",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 4² - 17²?",
+    "answers": [
+      "-273"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 8, what is 3x² + 2x + 1?",
+    "answers": [
+      "215",
+      "209",
+      "213",
+      "218"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is r² when r = 8?",
+    "answers": [
+      "69",
+      "64",
+      "71",
+      "72"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the supplementary angle of 60°?",
+    "answers": [
+      "128",
+      "120",
+      "114",
+      "126"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 5, what is 4x - 8?",
+    "answers": [
+      "20",
+      "18",
+      "6",
+      "12"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 12² - 16²?",
+    "answers": [
+      "-112"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = -2, what is 3x² + 2x + 1?",
+    "answers": [
+      "7",
+      "14",
+      "12",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is r² when r = 10?",
+    "answers": [
+      "104",
+      "100",
+      "92",
+      "108"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the supplementary angle of 30°?",
+    "answers": [
+      "146",
+      "155",
+      "150",
+      "153"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 7, what is 4x - 4?",
+    "answers": [
+      "33",
+      "19",
+      "31",
+      "24"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 6² - 3²?",
+    "answers": [
+      "20",
+      "35",
+      "27",
+      "22"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -10, what is 3x² + 2x + 1?",
+    "answers": [
+      "287",
+      "284",
+      "281",
+      "278"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is r² when r = 2?",
+    "answers": [
+      "12",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the supplementary angle of 120°?",
+    "answers": [
+      "66",
+      "60",
+      "55",
+      "61"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 9, what is 4x - 9?",
+    "answers": [
+      "36",
+      "27",
+      "31",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 13² - 8²?",
+    "answers": [
+      "109",
+      "105",
+      "108",
+      "97"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 3, what is 3x² + 2x + 1?",
+    "answers": [
+      "29",
+      "40",
+      "32",
+      "34"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is r² when r = 1?",
+    "answers": [
+      "4",
+      "0",
+      "1",
+      "9"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the supplementary angle of 90°?",
+    "answers": [
+      "88",
+      "90",
+      "81",
+      "82"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 1, what is 1x - 5?",
+    "answers": [
+      "2",
+      "4",
+      "-4",
+      "3"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 2² - 3²?",
+    "answers": [
+      "-5",
+      "0",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = -7, what is 3x² + 2x + 1?",
+    "answers": [
+      "130",
+      "134",
+      "131",
+      "138"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is r² when r = 9?",
+    "answers": [
+      "85",
+      "81",
+      "74",
+      "89"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the supplementary angle of 150°?",
+    "answers": [
+      "33",
+      "26",
+      "35",
+      "30"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = 2, what is 1x - 10?",
+    "answers": [
+      "0",
+      "-8",
+      "1"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is 4² - 2²?",
+    "answers": [
+      "13",
+      "12",
+      "5",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "If x = -5, what is 3x² + 2x + 1?",
+    "answers": [
+      "60",
+      "66",
+      "61",
+      "73"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is r² when r = 8?",
+    "answers": [
+      "62",
+      "64",
+      "70",
+      "57"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the supplementary angle of 45°?",
+    "answers": [
+      "130",
+      "133",
+      "138",
+      "135"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 4, what is 5x - 4?",
+    "answers": [
+      "20",
+      "16",
+      "8",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is 16² - 4²?",
+    "answers": [
+      "232",
+      "240",
+      "242",
+      "236"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "If x = 3, what is 3x² + 2x + 1?",
+    "answers": [
+      "34",
+      "38",
+      "35",
+      "25"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is r² when r = 8?",
+    "answers": [
+      "58",
+      "64",
+      "56",
+      "67"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the supplementary angle of 60°?",
+    "answers": [
+      "125",
+      "124",
+      "112",
+      "120"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  }
+]

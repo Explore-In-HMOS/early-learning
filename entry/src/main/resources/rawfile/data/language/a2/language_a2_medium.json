@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "How do you say 'I like to listen to music' in Chinese?",
+    "answers": ["我喜欢听音乐", "我喜欢唱歌", "我喜欢弹钢琴", "我喜欢看音乐会"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ bàba bǐ wǒ gāo' means 'My father is taller than me'. The character for 'than' is ____.",
+    "answers": ["比", "较", "更", "最"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'hobby'?",
+    "answers": ["爱好", "喜欢", "兴趣", "业余"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'sometimes' in Chinese is ____.",
+    "answers": ["有时候", "经常", "总是", "从不"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I went to Shanghai last year' in Chinese?",
+    "answers": ["我去年去了上海", "我今年去上海", "我明年去上海", "我以前去上海"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Qǐng wèn, huǒchēzhàn zài nǎlǐ?' means 'Excuse me, where is the train station?' The word for 'train station' is ____.",
+    "answers": ["火车站", "汽车站", "地铁站", "公交站"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'famous'?",
+    "answers": ["有名", "出名", "著名", "知名"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'interesting' is ____.",
+    "answers": ["有趣", "好玩", "有意思", "幽默"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I would like to order food' in Chinese?",
+    "answers": ["我想点菜", "我想吃饭", "我要点菜", "我点菜"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè jiàn yīfu tài guì le' means 'This piece of clothing is too expensive'. The word for 'expensive' is ____.",
+    "answers": ["贵", "便宜", "好", "差"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'piányi' mean?",
+    "answers": ["便宜 (cheap)", "贵 (expensive)", "好 (good)", "坏 (bad)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'turn left' in Chinese is ____.",
+    "answers": ["左转", "右转", "直走", "拐弯"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am 20 years old' in Chinese?",
+    "answers": ["我二十岁", "我二十个", "我二十年", "我二十了"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā shuō Yīngyǔ shuō de hěn hǎo' means 'He speaks English very well'. The word for 'very' in this structure is ____.",
+    "answers": ["很", "太", "非常", "真"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'email'?",
+    "answers": ["电子邮件", "邮件", "信", "邮信"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'computer' is ____.",
+    "answers": ["电脑", "计算机", "微机", "电算机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to exercise'?",
+    "answers": ["运动", "锻炼", "健身", "跑步"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒmen xià ge yuè qù Lúndūn' means 'We are going to London next month'. The word for 'next month' is ____.",
+    "answers": ["下个月", "上个月", "这个月", "每个月"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'She is more beautiful than me' in Chinese?",
+    "answers": ["她比我漂亮", "我比她漂亮", "她更漂亮", "她太漂亮"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'because' in Chinese is ____.",
+    "answers": ["因为", "所以", "但是", "而且"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'telephone'?",
+    "answers": ["电话", "手机", "座机", "话筒"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Suīrán hěn lèi, dànshì wǒ hěn kāixīn' means 'Although tired, I am very happy'. The word for 'but' is ____.",
+    "answers": ["但是", "可是", "然而", "不过"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to travel'?",
+    "answers": ["旅游", "旅行", "游玩", "度假"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'beach' is ____.",
+    "answers": ["海滩", "沙滩", "海边", "海岸"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have been to China' in Chinese?",
+    "answers": ["我去过中国", "我去中国", "我要去中国", "我喜欢中国"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài Běijīng zhù le sān nián' means 'He lived in Beijing for three years'. The particle that indicates past experience is ____.",
+    "answers": ["了", "过", "着", "的"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xià yǔ' mean?",
+    "answers": ["下雨 (to rain)", "下雪 (to snow)", "阴天 (cloudy)", "晴天 (sunny)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'umbrella' in Chinese is ____.",
+    "answers": ["雨伞", "伞", "雨衣", "遮阳伞"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I can speak a little Chinese' in Chinese?",
+    "answers": ["我会说一点儿中文", "我说中文一点", "我会中文一点", "我一点儿会说中文"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Qǐng bāng wǒ' means 'Please help me'. The word for 'help' is ____.",
+    "answers": ["帮", "帮助", "帮忙", "助"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'newspaper'?",
+    "answers": ["报纸", "新闻", "杂志", "报告"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'library' is ____.",
+    "answers": ["图书馆", "书店", "阅览室", "书房"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to return' (give back)?",
+    "answers": ["还", "回", "归", "返"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zuótiān méi lái shàngbān' means 'He didn't come to work yesterday'. The negative marker for past actions is ____.",
+    "answers": ["没", "不", "未", "无"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am looking for a job' in Chinese?",
+    "answers": ["我在找工作", "我要工作", "我找工作", "我找工作了"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'university' in Chinese is ____.",
+    "answers": ["大学", "学院", "高校", "大专"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'gānbēi' mean?",
+    "answers": ["干杯 (cheers)", "喝酒 (drink)", "杯子 (cup)", "干燥 (dry)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ xǐhuān yòng Zhōngwén xiě rìjì' means 'I like to write a diary in Chinese'. The word for 'diary' is ____.",
+    "answers": ["日记", "日志", "日报", "记事本"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to drive'?",
+    "answers": ["开车", "骑车", "坐车", "搭车"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'engineer' is ____.",
+    "answers": ["工程师", "技术员", "技师", "工师"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'It's very hot today' in Chinese?",
+    "answers": ["今天很热", "今天太热", "今天热", "今天很冷"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhège wèntí hěn nán' means 'This question is difficult'. The word for 'difficult' is ____.",
+    "answers": ["难", "容易", "简单", "复杂"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'Europe'?",
+    "answers": ["欧洲", "亚洲", "非洲", "美洲"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'passport' in Chinese is ____.",
+    "answers": ["护照", "签证", "身份证", "户口本"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to visit' (a place)?",
+    "answers": ["参观", "访问", "看望", "游览"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ xiǎng zū yí liàng chē' means 'I want to rent a car'. The word for 'rent' is ____.",
+    "answers": ["租", "借", "买", "卖"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have a headache' in Chinese?",
+    "answers": ["我头疼", "我肚子疼", "我牙疼", "我嗓子疼"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'medicine' is ____.",
+    "answers": ["药", "医", "药品", "药物"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bié kèqi' mean?",
+    "answers": ["别客气 (you're welcome)", "谢谢 (thanks)", "对不起 (sorry)", "没关系 (it's ok)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā měitiān wǎnshàng sànbù' means 'He takes a walk every evening'. The word for 'take a walk' is ____.",
+    "answers": ["散步", "走路", "跑步", "慢走"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

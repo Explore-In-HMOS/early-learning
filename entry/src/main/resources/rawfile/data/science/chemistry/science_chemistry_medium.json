@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Atom'?",
+    "answers": [
+      "even mixture",
+      "keeps its shape",
+      "takes the shape of its container",
+      "smallest unit of matter"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Molecule'?",
+    "answers": [
+      "even mixture",
+      "keeps its shape",
+      "smallest unit of matter",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solid'?",
+    "answers": [
+      "liquid to gas",
+      "smallest unit of matter",
+      "fills all available space",
+      "keeps its shape"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Liquid'?",
+    "answers": [
+      "gas to liquid",
+      "takes the shape of its container",
+      "substances combined physically",
+      "keeps its shape"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gas'?",
+    "answers": [
+      "fills all available space",
+      "two or more atoms bonded",
+      "gas to liquid",
+      "liquid to gas"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Evaporation'?",
+    "answers": [
+      "liquid to gas",
+      "gas to liquid",
+      "two or more atoms bonded",
+      "creates new substances"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Condensation'?",
+    "answers": [
+      "keeps its shape",
+      "gas to liquid",
+      "two or more atoms bonded",
+      "even mixture"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Mixture'?",
+    "answers": [
+      "liquid to gas",
+      "smallest unit of matter",
+      "substances combined physically",
+      "creates new substances"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solution'?",
+    "answers": [
+      "liquid to gas",
+      "even mixture",
+      "gas to liquid",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Reaction'?",
+    "answers": [
+      "substances combined physically",
+      "takes the shape of its container",
+      "creates new substances",
+      "keeps its shape"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Atom'?",
+    "answers": [
+      "gas to liquid",
+      "smallest unit of matter",
+      "two or more atoms bonded",
+      "takes the shape of its container"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Molecule'?",
+    "answers": [
+      "even mixture",
+      "gas to liquid",
+      "creates new substances",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solid'?",
+    "answers": [
+      "keeps its shape",
+      "substances combined physically",
+      "smallest unit of matter",
+      "fills all available space"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Liquid'?",
+    "answers": [
+      "substances combined physically",
+      "two or more atoms bonded",
+      "takes the shape of its container",
+      "liquid to gas"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gas'?",
+    "answers": [
+      "substances combined physically",
+      "two or more atoms bonded",
+      "creates new substances",
+      "fills all available space"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Evaporation'?",
+    "answers": [
+      "keeps its shape",
+      "liquid to gas",
+      "even mixture",
+      "creates new substances"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Condensation'?",
+    "answers": [
+      "keeps its shape",
+      "liquid to gas",
+      "two or more atoms bonded",
+      "gas to liquid"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Mixture'?",
+    "answers": [
+      "fills all available space",
+      "liquid to gas",
+      "substances combined physically",
+      "takes the shape of its container"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solution'?",
+    "answers": [
+      "even mixture",
+      "fills all available space",
+      "takes the shape of its container",
+      "liquid to gas"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Reaction'?",
+    "answers": [
+      "keeps its shape",
+      "substances combined physically",
+      "two or more atoms bonded",
+      "creates new substances"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Atom'?",
+    "answers": [
+      "keeps its shape",
+      "two or more atoms bonded",
+      "fills all available space",
+      "smallest unit of matter"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Molecule'?",
+    "answers": [
+      "two or more atoms bonded",
+      "creates new substances",
+      "even mixture",
+      "takes the shape of its container"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solid'?",
+    "answers": [
+      "keeps its shape",
+      "smallest unit of matter",
+      "takes the shape of its container",
+      "gas to liquid"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Liquid'?",
+    "answers": [
+      "creates new substances",
+      "takes the shape of its container",
+      "keeps its shape",
+      "fills all available space"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gas'?",
+    "answers": [
+      "fills all available space",
+      "gas to liquid",
+      "two or more atoms bonded",
+      "smallest unit of matter"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Evaporation'?",
+    "answers": [
+      "keeps its shape",
+      "liquid to gas",
+      "takes the shape of its container",
+      "even mixture"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Condensation'?",
+    "answers": [
+      "takes the shape of its container",
+      "gas to liquid",
+      "smallest unit of matter",
+      "creates new substances"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Mixture'?",
+    "answers": [
+      "creates new substances",
+      "keeps its shape",
+      "liquid to gas",
+      "substances combined physically"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solution'?",
+    "answers": [
+      "creates new substances",
+      "even mixture",
+      "takes the shape of its container",
+      "liquid to gas"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Reaction'?",
+    "answers": [
+      "even mixture",
+      "liquid to gas",
+      "fills all available space",
+      "creates new substances"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Atom'?",
+    "answers": [
+      "creates new substances",
+      "two or more atoms bonded",
+      "gas to liquid",
+      "smallest unit of matter"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Molecule'?",
+    "answers": [
+      "two or more atoms bonded",
+      "creates new substances",
+      "takes the shape of its container",
+      "even mixture"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solid'?",
+    "answers": [
+      "keeps its shape",
+      "even mixture",
+      "creates new substances",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Liquid'?",
+    "answers": [
+      "smallest unit of matter",
+      "fills all available space",
+      "even mixture",
+      "takes the shape of its container"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gas'?",
+    "answers": [
+      "even mixture",
+      "substances combined physically",
+      "fills all available space",
+      "liquid to gas"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Evaporation'?",
+    "answers": [
+      "gas to liquid",
+      "fills all available space",
+      "substances combined physically",
+      "liquid to gas"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Condensation'?",
+    "answers": [
+      "substances combined physically",
+      "even mixture",
+      "gas to liquid",
+      "fills all available space"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Mixture'?",
+    "answers": [
+      "creates new substances",
+      "gas to liquid",
+      "substances combined physically",
+      "keeps its shape"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solution'?",
+    "answers": [
+      "even mixture",
+      "keeps its shape",
+      "fills all available space",
+      "creates new substances"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Reaction'?",
+    "answers": [
+      "liquid to gas",
+      "creates new substances",
+      "two or more atoms bonded",
+      "keeps its shape"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Atom'?",
+    "answers": [
+      "gas to liquid",
+      "two or more atoms bonded",
+      "smallest unit of matter",
+      "creates new substances"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Molecule'?",
+    "answers": [
+      "liquid to gas",
+      "two or more atoms bonded",
+      "fills all available space",
+      "gas to liquid"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solid'?",
+    "answers": [
+      "keeps its shape",
+      "even mixture",
+      "smallest unit of matter",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Liquid'?",
+    "answers": [
+      "liquid to gas",
+      "keeps its shape",
+      "takes the shape of its container",
+      "even mixture"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Gas'?",
+    "answers": [
+      "fills all available space",
+      "liquid to gas",
+      "takes the shape of its container",
+      "substances combined physically"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Evaporation'?",
+    "answers": [
+      "liquid to gas",
+      "two or more atoms bonded",
+      "fills all available space",
+      "even mixture"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Condensation'?",
+    "answers": [
+      "gas to liquid",
+      "creates new substances",
+      "two or more atoms bonded",
+      "fills all available space"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Mixture'?",
+    "answers": [
+      "fills all available space",
+      "even mixture",
+      "substances combined physically",
+      "gas to liquid"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "What is the best definition of 'Solution'?",
+    "answers": [
+      "substances combined physically",
+      "smallest unit of matter",
+      "even mixture",
+      "liquid to gas"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the best definition of 'Reaction'?",
+    "answers": [
+      "even mixture",
+      "smallest unit of matter",
+      "creates new substances",
+      "two or more atoms bonded"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  }
+]

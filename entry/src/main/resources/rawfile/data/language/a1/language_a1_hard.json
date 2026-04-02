@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'elder brother'?",
+    "answers": ["哥哥", "弟弟", "姐姐", "妹妹"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete the sentence: 'Wǒ xǐhuān chī' means 'I like to eat'. The character for 'like' is ____.",
+    "answers": ["喜欢", "爱吃", "想", "要"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am a teacher' in Chinese?",
+    "answers": ["我是老师", "我是学生", "我是医生", "我是工人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'yesterday' in Chinese is ____.",
+    "answers": ["昨天", "今天", "明天", "后天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which character means 'to drink'?",
+    "answers": ["喝", "吃", "咬", "吸"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā shì wǒ de péngyou' means 'He is my friend'. The character for 'friend' is ____.",
+    "answers": ["朋友", "同学", "老师", "家人"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'tea'?",
+    "answers": ["茶", "水", "咖啡", "牛奶"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '100' in Chinese is ____.",
+    "answers": ["百", "千", "万", "十"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I have two cats' in Chinese?",
+    "answers": ["我有两只猫", "我有一只猫", "我有三只猫", "我没有猫"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'cold' is ____.",
+    "answers": ["冷", "热", "温", "凉"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to go'?",
+    "answers": ["去", "来", "走", "跑"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Nǐ jǐ suì?' means 'How old are you?' The character for 'year old' is ____.",
+    "answers": ["岁", "年", "月", "日"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'bàba māma' mean?",
+    "answers": ["爸爸妈妈 (father and mother)", "哥哥姐姐 (brother and sister)", "爷爷奶奶 (grandparents)", "叔叔阿姨 (uncle and aunt)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'book' is ____.",
+    "answers": ["书", "本", "册", "卷"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I don't understand' in Chinese?",
+    "answers": ["我不懂", "我懂", "我知道", "我不知道"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'red' is ____.",
+    "answers": ["红", "黄", "蓝", "绿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to like'?",
+    "answers": ["喜欢", "爱", "想", "要"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jīntiān xīngqī jǐ?' means 'What day is today?' The word for 'week' is ____.",
+    "answers": ["星期", "周", "礼拜", "日"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'dog'?",
+    "answers": ["狗", "猫", "鸟", "鱼"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '20' in Chinese is ____.",
+    "answers": ["二十", "十二", "两十", "廿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'She is a doctor' in Chinese?",
+    "answers": ["她是医生", "他是医生", "她是老师", "他是老师"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to sit' is ____.",
+    "answers": ["坐", "站", "走", "跑"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'very'?",
+    "answers": ["很", "太", "非常", "真"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒ jiā yǒu sān kǒu rén' means 'There are three people in my family'. The word for 'family' is ____.",
+    "answers": ["家", "家庭", "家人", "屋子"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'xièxie nǐ' mean?",
+    "answers": ["谢谢你 (thank you)", "对不起 (sorry)", "没关系 (it's ok)", "不客气 (you're welcome)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'school' is ____.",
+    "answers": ["学校", "学院", "大学", "中学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I want to go to China' in Chinese?",
+    "answers": ["我想去中国", "我要去中国", "我去中国", "我喜欢中国"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to have' in negative form (don't have) is ____.",
+    "answers": ["没有", "没", "不有", "无"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'delicious'?",
+    "answers": ["好吃", "好喝", "好看", "好听"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Nǐ huì shuō Zhōngwén ma?' means 'Can you speak Chinese?' The character for 'can' is ____.",
+    "answers": ["会", "能", "可以", "可能"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'apple'?",
+    "answers": ["苹果", "香蕉", "橘子", "草莓"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '30' in Chinese is ____.",
+    "answers": ["三十", "十三", "三拾", "卅"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'My name is Wang Ming' in Chinese?",
+    "answers": ["我叫王明", "我是王明", "我名字王明", "王明是我"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to buy' is ____.",
+    "answers": ["买", "卖", "购", "物"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'hot' (temperature)?",
+    "answers": ["热", "冷", "温", "凉"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǒmen qù gōngyuán' means 'We go to the park'. The word for 'park' is ____.",
+    "answers": ["公园", "花园", "动物园", "游乐场"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'duōshǎo qián' mean?",
+    "answers": ["多少钱 (how much money)", "多少 (how many)", "几个 (how many)", "什么 (what)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'time' is ____.",
+    "answers": ["时间", "时候", "时刻", "钟点"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'I am not a student' in Chinese?",
+    "answers": ["我不是学生", "我是学生", "我不学生", "我没学生"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to see' or 'to look' is ____.",
+    "answers": ["看", "见", "视", "观"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to know' (a person)?",
+    "answers": ["认识", "知道", "了解", "懂"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Míngtiān jiàn' means 'See you tomorrow'. The word for 'tomorrow' is ____.",
+    "answers": ["明天", "今天", "昨天", "后天"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'car'?",
+    "answers": ["车", "汽车", "火车", "自行车"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The number '15' in Chinese is ____.",
+    "answers": ["十五", "五十", "一五", "十五个"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'He is very tall' in Chinese?",
+    "answers": ["他很高", "他很矮", "他很胖", "他很瘦"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The character for 'to wear' (clothes) is ____.",
+    "answers": ["穿", "戴", "衣", "服"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which word means 'to sleep'?",
+    "answers": ["睡觉", "起床", "休息", "做梦"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhè shì shénme?' means 'What is this?' The character for 'this' is ____.",
+    "answers": ["这", "那", "哪", "谁"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'nǎlǐ nǎlǐ' mean? (common polite response)",
+    "answers": ["哪里哪里 (you flatter me)", "谢谢 (thanks)", "不客气 (you're welcome)", "没关系 (it's ok)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'shop' or 'store' is ____.",
+    "answers": ["商店", "超市", "市场", "店"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

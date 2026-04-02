@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a car?",
+    "answers": [
+      "Life jacket",
+      "Sunscreen",
+      "Crosswalk",
+      "Seat belt"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a bike?",
+    "answers": [
+      "Helmet",
+      "Emergency number",
+      "Fire extinguisher",
+      "Crosswalk"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a road?",
+    "answers": [
+      "Seat belt",
+      "Emergency number",
+      "Sunscreen",
+      "Crosswalk"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a boat?",
+    "answers": [
+      "Life jacket",
+      "Helmet",
+      "Fire extinguisher",
+      "Emergency number"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a fire?",
+    "answers": [
+      "Fire extinguisher",
+      "Sunscreen",
+      "Smoke alarm",
+      "Traffic light"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a sun?",
+    "answers": [
+      "Smoke alarm",
+      "Sunscreen",
+      "Emergency number",
+      "First aid kit"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a injury?",
+    "answers": [
+      "Fire extinguisher",
+      "Life jacket",
+      "First aid kit",
+      "Traffic light"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a home?",
+    "answers": [
+      "Life jacket",
+      "Crosswalk",
+      "Sunscreen",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a street?",
+    "answers": [
+      "Traffic light",
+      "Life jacket",
+      "Seat belt",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a help?",
+    "answers": [
+      "Emergency number",
+      "Fire extinguisher",
+      "Crosswalk",
+      "First aid kit"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a car?",
+    "answers": [
+      "First aid kit",
+      "Fire extinguisher",
+      "Seat belt",
+      "Traffic light"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a bike?",
+    "answers": [
+      "Helmet",
+      "First aid kit",
+      "Fire extinguisher",
+      "Seat belt"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a road?",
+    "answers": [
+      "First aid kit",
+      "Crosswalk",
+      "Life jacket",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a boat?",
+    "answers": [
+      "Life jacket",
+      "Smoke alarm",
+      "Traffic light",
+      "Seat belt"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a fire?",
+    "answers": [
+      "First aid kit",
+      "Emergency number",
+      "Seat belt",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a sun?",
+    "answers": [
+      "Sunscreen",
+      "Crosswalk",
+      "Life jacket",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a injury?",
+    "answers": [
+      "Seat belt",
+      "First aid kit",
+      "Smoke alarm",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a home?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Life jacket",
+      "Sunscreen"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a street?",
+    "answers": [
+      "Smoke alarm",
+      "Crosswalk",
+      "Fire extinguisher",
+      "Traffic light"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a help?",
+    "answers": [
+      "Traffic light",
+      "Seat belt",
+      "Emergency number",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a car?",
+    "answers": [
+      "Smoke alarm",
+      "Emergency number",
+      "Crosswalk",
+      "Seat belt"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a bike?",
+    "answers": [
+      "Crosswalk",
+      "Seat belt",
+      "Life jacket",
+      "Helmet"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a road?",
+    "answers": [
+      "Emergency number",
+      "Traffic light",
+      "Crosswalk",
+      "Seat belt"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a boat?",
+    "answers": [
+      "First aid kit",
+      "Crosswalk",
+      "Helmet",
+      "Life jacket"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a fire?",
+    "answers": [
+      "Fire extinguisher",
+      "First aid kit",
+      "Crosswalk",
+      "Life jacket"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a sun?",
+    "answers": [
+      "Smoke alarm",
+      "Traffic light",
+      "Sunscreen",
+      "First aid kit"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a injury?",
+    "answers": [
+      "Fire extinguisher",
+      "Seat belt",
+      "Sunscreen",
+      "First aid kit"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a home?",
+    "answers": [
+      "Fire extinguisher",
+      "Emergency number",
+      "Smoke alarm",
+      "Crosswalk"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a street?",
+    "answers": [
+      "Sunscreen",
+      "Emergency number",
+      "Crosswalk",
+      "Traffic light"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a help?",
+    "answers": [
+      "Smoke alarm",
+      "Traffic light",
+      "Helmet",
+      "Emergency number"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a car?",
+    "answers": [
+      "First aid kit",
+      "Helmet",
+      "Emergency number",
+      "Seat belt"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a bike?",
+    "answers": [
+      "Emergency number",
+      "Seat belt",
+      "Helmet",
+      "Smoke alarm"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a road?",
+    "answers": [
+      "Helmet",
+      "Smoke alarm",
+      "Sunscreen",
+      "Crosswalk"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a boat?",
+    "answers": [
+      "Sunscreen",
+      "Helmet",
+      "Fire extinguisher",
+      "Life jacket"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a fire?",
+    "answers": [
+      "Fire extinguisher",
+      "Traffic light",
+      "Helmet",
+      "Life jacket"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a sun?",
+    "answers": [
+      "Seat belt",
+      "First aid kit",
+      "Fire extinguisher",
+      "Sunscreen"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a injury?",
+    "answers": [
+      "Emergency number",
+      "Sunscreen",
+      "First aid kit",
+      "Life jacket"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a home?",
+    "answers": [
+      "Fire extinguisher",
+      "First aid kit",
+      "Smoke alarm",
+      "Sunscreen"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a street?",
+    "answers": [
+      "Helmet",
+      "Fire extinguisher",
+      "Traffic light",
+      "Emergency number"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a help?",
+    "answers": [
+      "First aid kit",
+      "Sunscreen",
+      "Emergency number",
+      "Seat belt"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a car?",
+    "answers": [
+      "Traffic light",
+      "Seat belt",
+      "Crosswalk",
+      "Helmet"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a bike?",
+    "answers": [
+      "Helmet",
+      "Seat belt",
+      "Life jacket",
+      "First aid kit"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a road?",
+    "answers": [
+      "Emergency number",
+      "Crosswalk",
+      "Fire extinguisher",
+      "Helmet"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a boat?",
+    "answers": [
+      "Traffic light",
+      "Helmet",
+      "Life jacket",
+      "Emergency number"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a fire?",
+    "answers": [
+      "Sunscreen",
+      "Traffic light",
+      "Life jacket",
+      "Fire extinguisher"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a sun?",
+    "answers": [
+      "Smoke alarm",
+      "Traffic light",
+      "Seat belt",
+      "Sunscreen"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a injury?",
+    "answers": [
+      "Traffic light",
+      "Seat belt",
+      "Crosswalk",
+      "First aid kit"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a home?",
+    "answers": [
+      "Smoke alarm",
+      "Sunscreen",
+      "Crosswalk",
+      "Traffic light"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which item helps keep you safe in a street?",
+    "answers": [
+      "Crosswalk",
+      "Traffic light",
+      "Helmet",
+      "Emergency number"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which item helps keep you safe in a help?",
+    "answers": [
+      "Crosswalk",
+      "Life jacket",
+      "Emergency number",
+      "Seat belt"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  }
+]

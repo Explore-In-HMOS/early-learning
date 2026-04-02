@@ -1,0 +1,84 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "leadership",
+      "value": "Leadership"
+    },
+    {
+      "name": "appTitle",
+      "value": "Education Learning"
+    },
+    {
+      "name": "globalRanking",
+      "value": "GLOBAL RANKINGS"
+    },
+    {
+      "name": "continue",
+      "value": "Next"
+    },
+    {
+      "name": "newUser",
+      "value": "New User"
+    },
+    {
+      "name": "noUserData",
+      "value": "No user data, redirecting..."
+    },
+    {
+      "name": "change",
+      "value": "Change"
+    },
+    {
+      "name": "saveChanges",
+      "value": "Save Changes"
+    },
+    {
+      "name": "quizHistory",
+      "value": "Quiz History"
+    },
+    {
+      "name": "noQuizzes",
+      "value": "No quizzes completed yet."
+    },
+    {
+      "name": "loadingQuestions",
+      "value": "Loading questions..."
+    },
+    {
+      "name": "perfect",
+      "value": "PERFECT !"
+    },
+    {
+      "name": "home",
+      "value": "HOME"
+    },
+    {
+      "name": "register",
+      "value": "Register"
+    },
+    {
+      "name": "chooseLevel",
+      "value": "CHOOSE LEVEL"
+    },
+    {
+      "name": "backToHome",
+      "value": "BACK TO HOME"
+    },
+    {
+      "name": "selectCourse",
+      "value": "SELECT COURSE"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "color": [
+    { "name": "global_background", "value": "#8ED67E" },
+    { "name": "button_background_blue", "value": "#3498DB" },
+    { "name": "text_primary_white", "value": "#FFFFFF" },
+    { "name": "icon_coin_gold", "value": "#FFD700" },
+    { "name": "icon_rank_medal", "value": "#FFA726" },
+    { "name": "avatar_border_color", "value": "#FFFFFF" },
+    { "name": "card_background_white", "value": "#FFFFFF" },
+    { "name": "card_text_dark", "value": "#2C3E50" },
+    { "name": "progress_track_transparent", "value": "#4DFFFFFF" },
+    { "name": "success_accent_green", "value": "#4CAF50" },
+    { "name": "error_accent_red", "value": "#E74C3C" },
+    { "name": "settings_button_blue_dark", "value": "#2980B9" },
+    { "name": "accent_Yellow", "value": "#F1C40F" },
+    { "name": "textOpacityWhite", "value": "#CCFFFFFF" }
+  ]
+}

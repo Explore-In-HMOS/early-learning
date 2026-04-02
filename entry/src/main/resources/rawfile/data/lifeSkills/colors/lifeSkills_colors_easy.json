@@ -1,0 +1,602 @@
+[
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many apples'?",
+    "answers": [
+      "Red",
+      "Brown",
+      "Pink",
+      "Black"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a clear sky'?",
+    "answers": [
+      "Brown",
+      "Black",
+      "Blue",
+      "Orange"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of grass'?",
+    "answers": [
+      "Green",
+      "Purple",
+      "Pink",
+      "Orange"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a lemon'?",
+    "answers": [
+      "Black",
+      "Orange",
+      "Yellow",
+      "Blue"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of a pumpkin'?",
+    "answers": [
+      "Purple",
+      "Orange",
+      "Brown",
+      "Blue"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of many grapes'?",
+    "answers": [
+      "Blue",
+      "Purple",
+      "Black",
+      "Brown"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of coal'?",
+    "answers": [
+      "Yellow",
+      "Purple",
+      "Black",
+      "Red"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of snow'?",
+    "answers": [
+      "Yellow",
+      "Green",
+      "White",
+      "Black"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many roses'?",
+    "answers": [
+      "Pink",
+      "Purple",
+      "Brown",
+      "Blue"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of chocolate'?",
+    "answers": [
+      "Pink",
+      "Black",
+      "Blue",
+      "Brown"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many apples'?",
+    "answers": [
+      "Green",
+      "White",
+      "Orange",
+      "Red"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a clear sky'?",
+    "answers": [
+      "Blue",
+      "Black",
+      "Pink",
+      "White"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of grass'?",
+    "answers": [
+      "White",
+      "Brown",
+      "Green",
+      "Pink"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a lemon'?",
+    "answers": [
+      "Orange",
+      "Yellow",
+      "Pink",
+      "Blue"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of a pumpkin'?",
+    "answers": [
+      "Blue",
+      "Brown",
+      "Yellow",
+      "Orange"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of many grapes'?",
+    "answers": [
+      "Purple",
+      "Yellow",
+      "White",
+      "Black"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of coal'?",
+    "answers": [
+      "Orange",
+      "Red",
+      "Purple",
+      "Black"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of snow'?",
+    "answers": [
+      "White",
+      "Red",
+      "Yellow",
+      "Purple"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many roses'?",
+    "answers": [
+      "Orange",
+      "Black",
+      "Blue",
+      "Pink"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of chocolate'?",
+    "answers": [
+      "Blue",
+      "Red",
+      "Brown",
+      "Green"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many apples'?",
+    "answers": [
+      "Blue",
+      "Red",
+      "Brown",
+      "White"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a clear sky'?",
+    "answers": [
+      "Brown",
+      "Red",
+      "Blue",
+      "Orange"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of grass'?",
+    "answers": [
+      "Green",
+      "Purple",
+      "Black",
+      "Orange"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a lemon'?",
+    "answers": [
+      "Red",
+      "White",
+      "Yellow",
+      "Brown"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of a pumpkin'?",
+    "answers": [
+      "Orange",
+      "Pink",
+      "Green",
+      "Black"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of many grapes'?",
+    "answers": [
+      "Black",
+      "Orange",
+      "Purple",
+      "Red"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of coal'?",
+    "answers": [
+      "White",
+      "Pink",
+      "Black",
+      "Brown"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of snow'?",
+    "answers": [
+      "Pink",
+      "Green",
+      "Blue",
+      "White"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many roses'?",
+    "answers": [
+      "Purple",
+      "Pink",
+      "Red",
+      "Orange"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of chocolate'?",
+    "answers": [
+      "Black",
+      "Purple",
+      "Brown",
+      "White"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many apples'?",
+    "answers": [
+      "White",
+      "Yellow",
+      "Pink",
+      "Red"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a clear sky'?",
+    "answers": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Purple"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of grass'?",
+    "answers": [
+      "Purple",
+      "Yellow",
+      "Black",
+      "Green"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a lemon'?",
+    "answers": [
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Green"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of a pumpkin'?",
+    "answers": [
+      "Orange",
+      "Green",
+      "Pink",
+      "Red"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of many grapes'?",
+    "answers": [
+      "Purple",
+      "Brown",
+      "Red",
+      "Green"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of coal'?",
+    "answers": [
+      "Red",
+      "Black",
+      "Yellow",
+      "Brown"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of snow'?",
+    "answers": [
+      "Green",
+      "Brown",
+      "White",
+      "Red"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many roses'?",
+    "answers": [
+      "Yellow",
+      "White",
+      "Pink",
+      "Blue"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of chocolate'?",
+    "answers": [
+      "Purple",
+      "Yellow",
+      "Blue",
+      "Brown"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many apples'?",
+    "answers": [
+      "Red",
+      "Green",
+      "White",
+      "Brown"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a clear sky'?",
+    "answers": [
+      "Yellow",
+      "Blue",
+      "Orange",
+      "Red"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of grass'?",
+    "answers": [
+      "Blue",
+      "White",
+      "Green",
+      "Pink"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of a lemon'?",
+    "answers": [
+      "Orange",
+      "Yellow",
+      "Purple",
+      "Black"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of a pumpkin'?",
+    "answers": [
+      "Yellow",
+      "Blue",
+      "Orange",
+      "Red"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of many grapes'?",
+    "answers": [
+      "Pink",
+      "Purple",
+      "Green",
+      "Red"
+    ],
+    "correctAnswer": 1,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of coal'?",
+    "answers": [
+      "Black",
+      "White",
+      "Pink",
+      "Orange"
+    ],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of snow'?",
+    "answers": [
+      "Brown",
+      "Yellow",
+      "White",
+      "Orange"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Which color matches this clue: 'the color of many roses'?",
+    "answers": [
+      "Black",
+      "Yellow",
+      "Pink",
+      "Purple"
+    ],
+    "correctAnswer": 2,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "Which color matches this clue: 'the color of chocolate'?",
+    "answers": [
+      "Pink",
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "correctAnswer": 3,
+    "image": ""
+  }
+]

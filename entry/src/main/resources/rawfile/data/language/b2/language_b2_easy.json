@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'globalization'?",
+    "answers": ["全球化", "本地化", "现代化", "工业化"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Kēxué jìshù de fāzhǎn tuīdòngle shèhuì jìnbù' means 'The development of science and technology promotes social progress'. The word for 'promotes' is ____.",
+    "answers": ["推动", "阻止", "影响", "改变"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'sustainable development' in Chinese?",
+    "answers": ["可持续发展", "快速发展", "稳定发展", "经济发展"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'artificial intelligence' is ____.",
+    "answers": ["人工智能", "人类智能", "机器智能", "电脑智能"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'huánjìng bǎohù' mean?",
+    "answers": ["环境保护", "环境破坏", "环境治理", "环境监测"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Qìhòu biànhuà duì quánqiú jīngjì yǐngxiǎng hěn dà' means 'Climate change has a great impact on the global economy'. The word for 'climate' is ____.",
+    "answers": ["气候", "天气", "温度", "气象"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'renewable energy' in Chinese?",
+    "answers": ["可再生能源", "不可再生能源", "传统能源", "新能源"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'democracy' in Chinese is ____.",
+    "answers": ["民主", "自由", "平等", "人权"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'human rights'?",
+    "answers": ["人权", "民权", "公民权", "基本权利"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jiàoyù tǐzhì de gǎigé shì yī gè fùzá de guòchéng' means 'The reform of the education system is a complex process'. The word for 'reform' is ____.",
+    "answers": ["改革", "改变", "变化", "革新"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'cultural diversity' in Chinese?",
+    "answers": ["文化多样性", "文化单一性", "文化差异", "文化交流"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'immigration' is ____.",
+    "answers": ["移民", "迁民", "移居", "迁徙"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'shèjiāo méitǐ' mean?",
+    "answers": ["社交媒体", "新闻媒体", "传统媒体", "数字媒体"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Wǎngluò ānquán wèntí yuè lái yuè shòudào guānzhù' means 'Network security issues are receiving increasing attention'. The word for 'security' is ____.",
+    "answers": ["安全", "危险", "保护", "防护"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'e-commerce' in Chinese?",
+    "answers": ["电子商务", "商务电子", "网上购物", "网络营销"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'innovation' in Chinese is ____.",
+    "answers": ["创新", "创造", "发明", "创意"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'startup company'?",
+    "answers": ["创业公司", "大公司", "跨国公司", "国有企业"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài guójì jīgòu gōngzuò, jīngcháng chūguó' means 'He works in an international organization and often goes abroad'. The word for 'organization' is ____.",
+    "answers": ["机构", "组织", "团体", "单位"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'supply chain' in Chinese?",
+    "answers": ["供应链", "需求链", "生产链", "物流链"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'inflation' is ____.",
+    "answers": ["通货膨胀", "通货紧缩", "经济危机", "市场波动"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'jīngzhèng lì' mean?",
+    "answers": ["竞争力", "合作力", "生产力", "创新力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Xiāofèi zhě quányì yīnggāi dédào bǎohù' means 'Consumer rights should be protected'. The word for 'consumer' is ____.",
+    "answers": ["消费者", "生产者", "销售者", "使用者"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'brand value' in Chinese?",
+    "answers": ["品牌价值", "产品质量", "公司声誉", "市场定位"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'marketing strategy' in Chinese is ____.",
+    "answers": ["营销策略", "销售计划", "市场调研", "广告宣传"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'investment'?",
+    "answers": ["投资", "融资", "筹资", "集资"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Gǔshì shìchǎng bōdòng hěn dà, tóuzī xūyào jǐnshèn' means 'The stock market fluctuates a lot, investment needs to be cautious'. The word for 'cautious' is ____.",
+    "answers": ["谨慎", "大胆", "盲目", "冲动"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'financial crisis' in Chinese?",
+    "answers": ["金融危机", "经济危机", "货币危机", "债务危机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'retirement' is ____.",
+    "answers": ["退休", "离职", "辞职", "退职"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'zhíyè fāzhǎn' mean?",
+    "answers": ["职业发展", "个人成长", "技能培训", "工作机会"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā zài xīnwén fābù huì shàng huídále jìzhě de wèntí' means 'He answered reporters' questions at the press conference'. The word for 'press conference' is ____.",
+    "answers": ["新闻发布会", "记者会", "媒体见面会", "新闻稿"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'public opinion' in Chinese?",
+    "answers": ["舆论", "民意", "公众意见", "社会声音"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'diplomacy' in Chinese is ____.",
+    "answers": ["外交", "外事", "国际关系", "对外政策"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'conflict'?",
+    "answers": ["冲突", "矛盾", "战争", "争端"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Hépíng fāzhǎn shì dāngjīn shìjiè de zhǔtí' means 'Peaceful development is the theme of today's world'. The word for 'peaceful' is ____.",
+    "answers": ["和平", "战争", "和谐", "稳定"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'United Nations' in Chinese?",
+    "answers": ["联合国", "国际联盟", "世界组织", "国际社会"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'poverty' is ____.",
+    "answers": ["贫困", "贫穷", "贫乏", "贫瘠"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'fùpín' mean?",
+    "answers": ["扶贫", "富裕", "贫困", "帮助"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Zhìliáo áizhèng de xīn yào yǐjīng yánzhì chénggōng' means 'A new drug for cancer has been successfully developed'. The word for 'cancer' is ____.",
+    "answers": ["癌症", "肿瘤", "疾病", "病毒"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'vaccine' in Chinese?",
+    "answers": ["疫苗", "药物", "针剂", "防疫针"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'epidemic' in Chinese is ____.",
+    "answers": ["流行病", "传染病", "瘟疫", "疫情"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'mental health'?",
+    "answers": ["心理健康", "身体健康", "精神健康", "生理健康"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Yùnduì yǒuzhùyú gǎishàn xīnqíng hé jiǎnqīng yālì' means 'Exercise helps improve mood and reduce stress'. The word for 'stress' is ____.",
+    "answers": ["压力", "紧张", "负担", "焦虑"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'work-life balance' in Chinese?",
+    "answers": ["工作与生活平衡", "工作压力", "生活质量", "工作时间"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'meditation' is ____.",
+    "answers": ["冥想", "沉思", "静坐", "禅修"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'yúkuài' mean?",
+    "answers": ["愉快 (happy)", "悲伤 (sad)", "愤怒 (angry)", "惊讶 (surprised)"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā de xìnggé hěn kāilǎng, róngyì jiāo péngyou' means 'His personality is very cheerful, easy to make friends'. The word for 'cheerful' is ____.",
+    "answers": ["开朗", "内向", "忧郁", "严肃"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'sense of belonging' in Chinese?",
+    "answers": ["归属感", "安全感", "幸福感", "满足感"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'loneliness' in Chinese is ____.",
+    "answers": ["孤独", "寂寞", "孤单", "独自"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'optimism'?",
+    "answers": ["乐观", "悲观", "积极", "消极"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Tā duì wèilái chōngmǎn xìnxīn' means 'He is full of confidence in the future'. The word for 'confidence' is ____.",
+    "answers": ["信心", "担心", "耐心", "细心"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'corporate social responsibility'?",
+    "answers": ["企业社会责任", "企业公民责任", "企业道德责任", "企业环境责任"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Gōngsī de zhìlǐ jiégòu duì tóuzī zhě de xìnrèn zhìguān zhòngyào' means 'The company's governance structure is crucial to investor confidence'. The word for 'governance structure' is ____.",
+    "answers": ["治理结构", "管理结构", "组织结构", "领导结构"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'sustainable competitive advantage' in Chinese?",
+    "answers": ["可持续竞争优势", "暂时竞争优势", "市场优势", "成本优势"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'due diligence' is ____.",
+    "answers": ["尽职调查", "审慎调查", "背景调查", "风险评估"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'qǐyè jiānbìng yǔ shōugòu' mean?",
+    "answers": ["企业兼并收购", "企业战略合作", "企业合资经营", "企业资产重组"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Gōngsī zhèngzài jìnxíng yī lún xīn de róngzī' means 'The company is conducting a new round of financing'. The word for 'financing' is ____.",
+    "answers": ["融资", "投资", "集资", "筹资"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'initial public offering' in Chinese?",
+    "answers": ["首次公开募股", "首次公开发行", "股票上市", "新股发行"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'shareholder value' in Chinese is ____.",
+    "answers": ["股东价值", "公司价值", "市场价值", "品牌价值"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'quantitative easing'?",
+    "answers": ["量化宽松", "定性宽松", "货币政策", "财政政策"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jīngjì quánqiúhuà jiājùle shōurù bù píngděng de xiànxiàng' means 'Economic globalization exacerbates the phenomenon of income inequality'. The word for 'inequality' is ____.",
+    "answers": ["不平等", "不公平", "不均衡", "不平均"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'paradigm shift' in Chinese?",
+    "answers": ["范式转变", "模式转变", "思维转变", "观念转变"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'epistemology' is ____.",
+    "answers": ["认识论", "知识论", "方法论", "逻辑学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'cúnzài zhǔyì' mean?",
+    "answers": ["存在主义", "唯心主义", "唯物主义", "实用主义"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Dàodé xiāngduì zhǔyì rènwéi dàodé biāozhǔn shì xiāngduì de' means 'Moral relativism believes that moral standards are relative'. The word for 'moral relativism' is ____.",
+    "answers": ["道德相对主义", "道德绝对主义", "道德普遍主义", "道德虚无主义"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'cognitive bias' in Chinese?",
+    "answers": ["认知偏差", "认知偏见", "思维偏差", "心理偏差"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'confirmation bias' in Chinese is ____.",
+    "answers": ["确认偏误", "证实偏见", "验证偏差", "肯定倾向"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'artificial general intelligence'?",
+    "answers": ["通用人工智能", "专用人工智能", "强人工智能", "弱人工智能"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Jīqì xuéxí shì réngōng zhìnéng de yī gè zhòngyào fēnzhī' means 'Machine learning is an important branch of artificial intelligence'. The word for 'machine learning' is ____.",
+    "answers": ["机器学习", "深度学习", "强化学习", "监督学习"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'neural network' in Chinese?",
+    "answers": ["神经网络", "神经元网络", "人工网络", "智能网络"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'algorithmic bias' is ____.",
+    "answers": ["算法偏见", "程序偏见", "数据偏见", "人工智能偏见"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'shùzì huà zhuǎnxíng' mean?",
+    "answers": ["数字化转型", "数字革命", "数字升级", "数字创新"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Qūkuài lián jìshù zài jīnróng lǐngyù de yìngyòng yuè lái yuè guǎngfàn' means 'The application of blockchain technology in the financial field is becoming more and more extensive'. The word for 'application' is ____.",
+    "answers": ["应用", "使用", "运用", "采用"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'cryptocurrency' in Chinese?",
+    "answers": ["加密货币", "数字货币", "虚拟货币", "电子货币"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'biotechnology' in Chinese is ____.",
+    "answers": ["生物技术", "生物工程", "生命科学", "基因工程"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'gene editing'?",
+    "answers": ["基因编辑", "基因改造", "基因修饰", "基因修复"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Kèlóng jìshù yǐnqǐle guǎngfàn de lúnlǐ zhēngyì' means 'Cloning technology has sparked widespread ethical controversy'. The word for 'ethical' is ____.",
+    "answers": ["伦理", "道德", "道义", "人伦"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'stem cell research' in Chinese?",
+    "answers": ["干细胞研究", "基因研究", "细胞研究", "医学研究"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'pandemic preparedness' is ____.",
+    "answers": ["大流行病防范", "疫情防控", "疾病预防", "公共卫生准备"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'qúnmiǎn yìlì' mean?",
+    "answers": ["群体免疫力", "个体免疫力", "自然免疫力", "人工免疫力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Kàngshēngsù nàiyào shì quánqiú gōnggòng wèishēng de yánjùn tiǎozhàn' means 'Antibiotic resistance is a serious challenge to global public health'. The word for 'antibiotic resistance' is ____.",
+    "answers": ["抗生素耐药性", "抗菌素耐药性", "药物耐药性", "细菌耐药性"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'mental resilience' in Chinese?",
+    "answers": ["心理韧性", "心理弹性", "心理承受力", "心理恢复力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'burnout syndrome' in Chinese is ____.",
+    "answers": ["职业倦怠综合症", "工作倦怠症", "疲劳综合症", "过劳症"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'mindfulness'?",
+    "answers": ["正念", "冥想", "专注", "觉知"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Shèhuì xīn lǐ xué yánjiū gè tǐ zài shèhuì zhōng de xíngwéi hé xīn lǐ guòchéng' means 'Social psychology studies individual behavior and psychological processes in society'. The word for 'social psychology' is ____.",
+    "answers": ["社会心理学", "群体心理学", "组织心理学", "应用心理学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'cognitive dissonance' in Chinese?",
+    "answers": ["认知失调", "认知冲突", "心理失调", "思维冲突"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'identity crisis' is ____.",
+    "answers": ["身份认同危机", "自我认同危机", "文化认同危机", "社会认同危机"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'wénhuà shēntài xìtǒng' mean?",
+    "answers": ["文化生态系统", "文化环境", "文化多样性", "文化保护"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Quánqiú zhìlǐ tǐxì miànlín zhe gè zhǒng tiǎozhàn hé gǎigé de yālì' means 'The global governance system is facing various challenges and pressures for reform'. The word for 'global governance' is ____.",
+    "answers": ["全球治理", "国际治理", "世界治理", "地球治理"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'multilateralism' in Chinese?",
+    "answers": ["多边主义", "单边主义", "双边主义", "区域主义"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'geopolitics' in Chinese is ____.",
+    "answers": ["地缘政治学", "地理政治学", "国际政治学", "战略地理学"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'soft power'?",
+    "answers": ["软实力", "硬实力", "文化实力", "国家实力"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Qìhòu nánmín wèntí rìyì shòudào guójì shèhuì de guānzhù' means 'The issue of climate refugees is receiving increasing attention from the international community'. The word for 'climate refugees' is ____.",
+    "answers": ["气候难民", "环境难民", "生态难民", "自然灾害难民"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'food security' in Chinese?",
+    "answers": ["粮食安全", "食品安全", "食物保障", "农业安全"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The Chinese word for 'water scarcity' is ____.",
+    "answers": ["水资源短缺", "缺水问题", "水资源危机", "水荒"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What does 'néngyuán ānquán' mean?",
+    "answers": ["能源安全", "能源危机", "能源保障", "能源供应"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Xúnhuán jīngjì shì shíxiàn kě chíxù fāzhǎn de zhòngyào tújìng' means 'Circular economy is an important way to achieve sustainable development'. The word for 'circular economy' is ____.",
+    "answers": ["循环经济", "线性经济", "绿色经济", "低碳经济"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "How do you say 'carbon neutrality' in Chinese?",
+    "answers": ["碳中和", "碳达峰", "零碳排放", "净零排放"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "The word for 'ecological footprint' in Chinese is ____.",
+    "answers": ["生态足迹", "环境足迹", "碳足迹", "生态影响"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 2,
+    "description": "What is the Chinese word for 'intergenerational equity'?",
+    "answers": ["代际公平", "代际正义", "代际平等", "代际责任"],
+    "correctAnswer": 0,
+    "image": ""
+  },
+  {
+    "type": 1,
+    "description": "Complete: 'Kēxué yánjiū de chéngxìn wèntí guānxì dào xuéshù shēngtài de jiànkāng fāzhǎn' means 'The issue of integrity in scientific research is related to the healthy development of the academic ecosystem'. The word for 'integrity' is ____.",
+    "answers": ["诚信", "诚实", "信用", "信任"],
+    "correctAnswer": 0,
+    "image": ""
+  }
+]
